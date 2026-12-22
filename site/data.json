@@ -1,0 +1,3233 @@
+{
+  "meta": {
+    "updated": "2026-12-22T12:58:01+08:00",
+    "schedule": "每日 09:00 自动更新",
+    "source": "抖音/小红书登录态采集（DouK-Downloader / Spider_XHS）；登录态失效时降级为搜索引擎公开摘要，缺失数据标「待确认」",
+    "filter": "仅妆造相关；已剔除娱乐八卦、带货推广、纯护肤科普等无关内容",
+    "login": {
+      "douyin": "valid",
+      "xhs": "valid"
+    }
+  },
+  "trends": {
+    "date": "2026-12-22",
+    "text": "双平台登录态已点亮。抖音侧变妆转场进入「BGM矩阵」阶段：「我想我不够好」「你的不经意」「补完妆来撕你」「擦粉舞」多创作者同题模仿，百万赞标杆（江鱼礼礼烟熏变妆122万、kk张换头83万）；圣诞/年末/春节节点营销已启动（圣诞变装预告、公主头盘发、「春节变美冲刺班」）。小红书侧韩系清透/冷都女/「美式白开水妆」妆教密集上新，「贵女感」「建模感」成审美新词。跨平台共振：新娘妆向韩系清透/极简（少饰品）收敛，明制汉服×雪景/情侣CP是古风流量密码（西安/洛阳旅拍），黛玉妆双平台同步升温。行业信号：「4500没有跟妆」定价讨论、洛阳妆造避雷帖高互动——消费者决策类内容值得化妆师关注。布局建议：发型教程引流 + 新中式/明制提案 + 细分场景（晨袍/订婚/圣诞年会）+ 节点跟练。"
+  },
+  "items": [
+    {
+      "id": "7721675252929814386",
+      "title": "沉浸式汉服化妆全过程：温柔修容、古典描眉，还原古人温婉气韵（明制凤冠霞帔妆造）",
+      "author": "兰陵永芳婚纱摄影",
+      "date": "2026-12-21",
+      "likes": 298000,
+      "url": "https://www.douyin.com/video/7721675252929814386",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "29.8 万赞的沉浸式古妆全过程——「修容+古典描眉」逐步实录是汉服妆造内容的爆款模板，可直接复刻为自家妆造过程记录。"
+    },
+    {
+      "id": "7721633083377001935",
+      "title": "分享一组美美的新中式新娘妆容！（秀禾/龙凤褂妆容造型）",
+      "author": "@完颜康宁",
+      "date": "2026-12-21",
+      "likes": 97000,
+      "url": "https://www.douyin.com/video/7721633083377001935",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "新中式秀禾/龙凤褂妆面组图 9.7 万赞，且「27 年婚礼妆订婚妆起订」——年末年初是新娘跟妆锁单窗口，宜同步开启明年档期预售。"
+    },
+    {
+      "id": "7721688963128361723",
+      "title": "其实你根本没爱过我！亚裔风变妆（江琼摇）",
+      "author": "初七",
+      "date": "2026-12-21",
+      "likes": 432000,
+      "url": "https://www.douyin.com/video/7721688963128361723",
+      "cats": [
+        "变妆"
+      ],
+      "point": "43.2 万赞：亚裔妆变妆 + 情感文案 + 江琼摇热梗卡点，是当前变妆类最高流量组合，适合拍一条同款反差转场。"
+    },
+    {
+      "id": "7721636379529294026",
+      "title": "两分钟教会你抓出美式前刺",
+      "author": "一支彦",
+      "date": "2026-12-21",
+      "likes": 19738000,
+      "url": "https://www.douyin.com/video/7721636379529294026",
+      "cats": [
+        "发型"
+      ],
+      "point": "近 2000 万赞的现象级男士发型内容——男士抓发/理容是被低估的流量蓝海，妆造账号可补一条男士造型教程拉新。"
+    },
+    {
+      "id": "7721747890897471743",
+      "title": "超慢动作丸子头教程",
+      "author": "爱编发的小童",
+      "date": "2026-12-21",
+      "likes": 1810000,
+      "url": "https://www.douyin.com/video/7721747890897471743",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "181 万赞：超慢动作逐帧拆解 + 「手残党也能学会」标签，是发型教程的流量密码，教学节奏值得直接借鉴。"
+    },
+    {
+      "id": "7721731825043314505",
+      "title": "卷发教程来袭～发型对整体妆造的完成度真的很重要！",
+      "author": "飞飞学姐",
+      "date": "2026-12-21",
+      "likes": 1553000,
+      "url": "https://www.douyin.com/video/7721731825043314505",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "155.3 万赞的新手卷发教程——「发型决定妆造完成度」的话术可直接用于跟妆交付时的发型环节讲解。"
+    },
+    {
+      "id": "7721621210362437043",
+      "title": "4种百搭减龄发型！可盐可甜，不同风格随心换，日常超实用",
+      "author": "王哈哈发型分享",
+      "date": "2026-12-21",
+      "likes": 223000,
+      "url": "https://www.douyin.com/video/7721621210362437043",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "22.3 万赞的「一条视频 4 款发型」合集结构（花苞头/慵懒盘发/编发复刻），信息密度高，适合做客户自打理教程合集。"
+    },
+    {
+      "id": "7721695854452928931",
+      "title": "这才是低丸子头的正确扎法（大肠发圈花式扎法）",
+      "author": "飞姐编发",
+      "date": "2026-12-21",
+      "likes": 119000,
+      "url": "https://www.douyin.com/video/7721695854452928931",
+      "cats": [
+        "发型"
+      ],
+      "point": "11.9 万赞：低丸子头 + 大肠发圈的秋冬发饰搭配思路，妆造交付时备几款发饰即可低成本提升造型完成度。"
+    },
+    {
+      "id": "7721869379259895066",
+      "title": "简单好看日常编发扎发教程",
+      "author": "千灵-小婷",
+      "date": "2026-12-22",
+      "likes": 39000,
+      "url": "https://www.douyin.com/video/7721869379259895066",
+      "cats": [
+        "发型"
+      ],
+      "point": "今晨发布 1 小时即 3.9 万赞，日常编发扎发需求旺盛，早间时段发布发型教程有流量红利。"
+    },
+    {
+      "id": "7721781440506013099",
+      "title": "蓝蝶汉服妆造，温柔又灵动（蓝色系蝴蝶主题）",
+      "author": "萍籽籽民族服饰写真馆",
+      "date": "2026-12-21",
+      "likes": 14000,
+      "url": "https://www.douyin.com/video/7721781440506013099",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "蓝色系 + 蝴蝶元素的主题化汉服妆造——按色彩/意象做主题企划，是汉服写真提案的差异化打法。"
+    },
+    {
+      "id": "7721642411893868416",
+      "title": "婚礼全天跟妆：一天解锁新娘5套绝美造型",
+      "author": "铂宫卡帝亚露露",
+      "date": "2026-12-21",
+      "likes": 3281,
+      "url": "https://www.douyin.com/video/7721642411893868416",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "全天跟妆 5 套造型切换（含蒙古袍送客收尾）——多造型套系是全天跟妆高客单方案的展示模板，民族服饰收尾有记忆点。"
+    },
+    {
+      "id": "7720541904421148362",
+      "title": "还在纠结做什么汉服妆造？看看这款女帝造型，凤冠加身，庄重又惊艳",
+      "author": "西安汉服妆造设计师",
+      "date": "2026-12-21",
+      "likes": 1361,
+      "url": "https://www.douyin.com/video/7720541904421148362",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "女帝/凤冠庄重款是景区体验型汉服妆造的高客单选项，「谁穿谁有范儿」的提案话术适合到店转化。"
+    },
+    {
+      "id": "7721700791261893242",
+      "title": "谁家的清冷大师姐（汉服妆造前后对比）",
+      "author": "静文（练妆版）",
+      "date": "2026-12-21",
+      "likes": 115,
+      "url": "https://www.douyin.com/video/7721700791261893242",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "「清冷大师姐」武侠人设向妆造——给人设而非给朝代做妆造，是汉服内容的新叙事角度。"
+    },
+    {
+      "id": "7721637252534815473",
+      "title": "做了6年新娘跟妆：婚礼美瞳怎么选不翻车",
+      "author": "494.",
+      "date": "2026-12-21",
+      "likes": 4,
+      "url": "https://www.douyin.com/note/7721637252534815473",
+      "cats": [
+        "新娘·新中式",
+        "眼妆"
+      ],
+      "point": "细锁边、无高光、棕黑自然款、日抛优先 + 提前试戴——可直接写进跟妆须知，避免婚礼当天美瞳磨眼干涩翻车。"
+    },
+    {
+      "id": "7721653979633605794",
+      "title": "挑战改造100位粉丝6️⃣（素人变妆挑战）",
+      "author": "魚糕🐟",
+      "date": "2026-12-21",
+      "likes": 4,
+      "url": "https://www.douyin.com/note/7721653979633605794",
+      "cats": [
+        "变妆",
+        "新娘·新中式"
+      ],
+      "point": "「改造 100 位粉丝」系列化素人改造挑战，连载感强、素人前后反差自带说服力，是化妆师账号获客的内容模板。"
+    },
+    {
+      "id": "7721655413343719141",
+      "title": "终于知道别人的底妆为什么那么服帖了～",
+      "author": "昕宝",
+      "date": "2026-12-21",
+      "likes": 19000,
+      "url": "https://www.douyin.com/video/7721655413343719141",
+      "cats": [
+        "底妆"
+      ],
+      "point": "底妆服帖度是普通用户最强痛点，跟妆/日常妆服务中可把「底妆打底手法」拆成可讲解的卖点，增强客户信任感。"
+    },
+    {
+      "id": "7721707711976574271",
+      "title": "新手速成版！完美不卡粉妆容 5min 详细全妆跟练",
+      "author": "教化妆的真真",
+      "date": "2026-12-21",
+      "likes": 1029,
+      "url": "https://www.douyin.com/video/7721707711976574271",
+      "cats": [
+        "教程",
+        "底妆"
+      ],
+      "point": "「5 分钟跟练 + 步骤超全」的速成教学结构适合做引流内容，可复刻为客户妆前自护理小教程。"
+    },
+    {
+      "id": "7721636828840218618",
+      "title": "斜刘海会走到你心上吗（斜刘海造型教程）",
+      "author": "yyuan",
+      "date": "2026-12-21",
+      "likes": 23000,
+      "url": "https://www.douyin.com/video/7721636828840218618",
+      "cats": [
+        "发型"
+      ],
+      "point": "碎发整理膏 + 斜刘海这类「小细节发型」内容互动极高，妆造交付时附赠刘海/碎发处理小技巧，是低成本高感知的加分项。"
+    },
+    {
+      "id": "7721581494438883429",
+      "title": "小鹿角睫毛：温柔自然多层次嫁接感，上镜清透放大眼睛",
+      "author": "小多多呀。",
+      "date": "2026-12-21",
+      "likes": 65000,
+      "url": "https://www.douyin.com/video/7721581494438883429",
+      "cats": [
+        "眼妆"
+      ],
+      "point": "本日互动最高的妆造单品内容——「无辜感、多层次、上镜清透」是当下眼妆关键词，选假睫毛优先分段式自然款而非浓密整排款。"
+    },
+    {
+      "id": "7721545129882210442",
+      "title": "新中式新娘妆造太懂女孩子喜好了（跟妆师实录）",
+      "author": "合肥樊丽玲丨化妆美学",
+      "date": "2026-12-21",
+      "likes": null,
+      "url": "https://www.douyin.com/note/7721545129882210442",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "跟妆师第一视角方法论——妆面走温婉东方路线、避免浓郁色彩堆砌、配饰与妆面同风格统一，可直接套用到新中式婚礼跟妆方案。"
+    },
+    {
+      "id": "7721691540091292298",
+      "title": "明清新中式妆造：古雅温婉，韵味十足",
+      "author": "荔枝🌈（美匠学校）",
+      "date": "2026-12-21",
+      "likes": 0,
+      "url": "https://www.douyin.com/note/7721691540091292298",
+      "cats": [
+        "古风汉服",
+        "新娘·新中式"
+      ],
+      "point": "「不是复刻旧时光，而是把东方美学穿在身上」——明制/清制细分朝代妆造是汉服妆造的差异化方向，适合写真类客户提案。"
+    },
+    {
+      "id": "7721689022213175142",
+      "title": "保姆级化妆教程（附详细产品）",
+      "author": "哆米Domi Makeup",
+      "date": "2026-12-21",
+      "likes": 1451,
+      "url": "https://www.douyin.com/video/7721689022213175142",
+      "cats": [
+        "教程"
+      ],
+      "point": "新手向完整妆教 + 产品清单，适合转给入门客户做科普。"
+    },
+    {
+      "id": "7721642613585078379",
+      "title": "不一样的新中式妆造 · 花朵氛围感造型",
+      "author": "团子 化妆师",
+      "date": "2026-12-21",
+      "likes": 1080,
+      "url": "https://www.douyin.com/video/7721642613585078379",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "同行新作：用花朵营造新中式氛围感，可借鉴造型思路。"
+    },
+    {
+      "id": "7719163915889228699",
+      "title": "“Mask Off” 亚裔妆容变妆转场",
+      "author": "网瘾少女",
+      "date": "2026-12-15",
+      "likes": 71000,
+      "url": "https://www.douyin.com/video/7719163915889228699",
+      "cats": [
+        "变妆"
+      ],
+      "point": "妆前妆后强反差 + 卡点转场，是当前妆造类的高流量模板，值得拍一条。"
+    },
+    {
+      "id": "6b29d695000000000a03ff0c",
+      "title": "太太太太太想教人化妆啦！",
+      "author": "歪歪（回关教～）",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29d695000000000a03ff0c?xsec_token=ABaqPym9VpCv9biPzYAYeDZK3yPOe7QYvoNawgy4i7--0=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "「太太太太太想教人化妆啦」——20万赞爆款标题已被快速模仿，验证了人设式妆教标题的可复制性。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d3b40000000014020fb9",
+      "title": "💅🏻妆教跟练 | 6mins美式白开水妆速学！",
+      "author": "-陈苇婷-",
+      "date": "2026-12-22",
+      "likes": 78,
+      "url": "https://www.xiaohongshu.com/explore/6b29d3b40000000014020fb9?xsec_token=ABaqPym9VpCv9biPzYAYeDZBMRbzqXIgBKXjW65Scs3aI=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "「美式白开水妆」6min速学——新妆容风格词+短时长跟练，淡颜日常妆新变体。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d2e2000000001203cfe5",
+      "title": "谁说鹅蛋脸不能化妆？！姐妹们一起变漂亮～",
+      "author": "Crush.（回关教～）",
+      "date": "2026-12-22",
+      "likes": 3,
+      "url": "https://www.xiaohongshu.com/explore/6b29d2e2000000001203cfe5?xsec_token=ABaqPym9VpCv9biPzYAYeDZMji9mvLoywopEtOuMeiMoU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "「谁说鹅蛋脸不能化妆」脸型反焦虑选题，分脸型内容持续有流量。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b293bb5000000000a03ecbd",
+      "title": "化妆13年，分享我的年度淡妆技巧！",
+      "author": "奶油Rex",
+      "date": "2026-12-21",
+      "likes": 462,
+      "url": "https://www.xiaohongshu.com/explore/6b293bb5000000000a03ecbd?xsec_token=ABaqPym9VpCv9biPzYAYeDZDbEn5ZzbrUdQ2ZXuMoZ83I=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "化妆13年年度淡妆技巧总结——年资背书+年度盘点，专业人设内容。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2937e6000000002901026a",
+      "title": "新手学化妆最快的进步方法…",
+      "author": "不是兔兔",
+      "date": "2026-12-21",
+      "likes": 5,
+      "url": "https://www.xiaohongshu.com/explore/6b2937e6000000002901026a?xsec_token=ABaqPym9VpCv9biPzYAYeDZJ_NVpygr4FfGtH070ZsdG4=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "「新手学化妆最快的进步方法」——学习方法论类选题，区别于具体妆教。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b291ae1000000002501c7d1",
+      "title": "狐系眼妆教程来喽～",
+      "author": "新濠免税-Mirelle",
+      "date": "2026-12-21",
+      "likes": 12,
+      "url": "https://www.xiaohongshu.com/explore/6b291ae1000000002501c7d1?xsec_token=ABaqPym9VpCv9biPzYAYeDZEqq-HnIJimO8WjQraC1BFs=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "狐系眼妆教程——「狐系」是眼妆风格热词，拉长上扬眼线需求。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2915e4000000000f032786",
+      "title": "韩妆眼影教程",
+      "author": "春种一粒粟",
+      "date": "2026-12-21",
+      "likes": 23,
+      "url": "https://www.xiaohongshu.com/explore/6b2915e4000000000f032786?xsec_token=ABaqPym9VpCv9biPzYAYeDZDgSs2wRjv6hC0fJdY1ibhU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "韩妆眼影教程——韩系眼影配色持续是新手学习热点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b21599b000000000d033d4d",
+      "title": "4min妆教超清楚无废话爆改网感冷都女妆！",
+      "author": "好饱是喵",
+      "date": "2026-12-21",
+      "likes": 185,
+      "url": "https://www.xiaohongshu.com/explore/6b21599b000000000d033d4d?xsec_token=AB0aFBWa0f8_EuMmGJydvDxrfSWcIHfUxGwe_7dzrODzs=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "4min无废话爆改网感冷都女妆——冷都女趋势的短平快跟练版本。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2911b5000000001b029f74",
+      "title": "新手VS高手，无需修容的4点光影提亮法~",
+      "author": "婷tt",
+      "date": "2026-12-21",
+      "likes": 19,
+      "url": "https://www.xiaohongshu.com/explore/6b2911b5000000001b029f74?xsec_token=ABaqPym9VpCv9biPzYAYeDZGEV8acMERsw_UXysSO0yaM=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "新手VS高手：无需修容的4点光影提亮法——对比式教学+修容替代方案。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b290e730000000004025ecd",
+      "title": "新手友好❗️5min全妆跟练👊日常淡妆",
+      "author": "夏目教化妆",
+      "date": "2026-12-21",
+      "likes": 15,
+      "url": "https://www.xiaohongshu.com/explore/6b290e730000000004025ecd?xsec_token=ABaqPym9VpCv9biPzYAYeDZJK-sQEFZsw-6PSeqPuMm9E=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "新手友好5min全妆跟练日常淡妆——「新手友好」标签降低门槛。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b28fe860000000014019a2a",
+      "title": "正确化妆流程+手法来啦，新手淡妆教程！",
+      "author": "杨洋化妆教学",
+      "date": "2026-12-22",
+      "likes": 3,
+      "url": "https://www.xiaohongshu.com/explore/6b28fe860000000014019a2a?xsec_token=ABBxcb1vn9dpAZH-X8e6nMiLTgHSKZwH3jTOcy5JFyoWQ=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "正确化妆流程+手法新手淡妆教程——流程正确性科普长盛不衰。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b28f2aa000000002501fb43",
+      "title": "手抖手残也能画好眼线换个画法的事儿",
+      "author": "赵大钳子",
+      "date": "2026-12-21",
+      "likes": 894,
+      "url": "https://www.xiaohongshu.com/explore/6b28f2aa000000002501fb43?xsec_token=ABBxcb1vn9dpAZH-X8e6nMiKaYNxKH2SjGisd39KfKeLo=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "手抖手残也能画好眼线「换个画法」——工具/手法替代方案解决痛点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29dbb4000000000902d163",
+      "title": "我的婚礼造型真的好喜欢啊啊啊啊啊啊啊",
+      "author": "化妆师-小丽🌍=🍠",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29dbb4000000000902d163?xsec_token=ABaqPym9VpCv9biPzYAYeDZNBruwo0uEM1oZ4a9KQvzKg=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "化妆师晒婚礼造型成品获客户式赞叹——客片情绪化表达引共鸣。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d9dd000000000f0330a8",
+      "title": "荆州新娘妆｜风格不被定义",
+      "author": "Moli美妆",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29d9dd000000000f0330a8?xsec_token=ABaqPym9VpCv9biPzYAYeDZJZTtXLR5wxCO8uJW8D1h44=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "「风格不被定义」新娘妆——个性化定制卖点，地域跟妆差异化。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29cc450000000004024fba",
+      "title": "鲜花抽丝新娘妆｜新手也能get的灵动思路",
+      "author": "佐依化妆讲师梦凡",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29cc450000000004024fba?xsec_token=ABaqPym9VpCv9biPzYAYeDZJ_pDVd2XIBkRaERUL8NV3k=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "鲜花抽丝新娘妆「新手也能get的灵动思路」——化妆讲师拆解鲜花造型技法，高借鉴价值。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b292501000000000c00c85f",
+      "title": "柔焦韩系新娘妆 温柔氛围感满满",
+      "author": "西安化妆师玉玉",
+      "date": "2026-12-21",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b292501000000000c00c85f?xsec_token=ABaqPym9VpCv9biPzYAYeDZFZ4d-Wcq7hCeNUsajROWgU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "柔焦韩系新娘妆温柔氛围感——韩系柔焦是新娘妆热门风格。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2920f1000000000c00ec4f",
+      "title": "一眼心动的明艳国风新娘妆💖吉祥如意焊身上",
+      "author": "宿州澜尚化妆培训",
+      "date": "2026-12-21",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b2920f1000000000c00ec4f?xsec_token=ABaqPym9VpCv9biPzYAYeDZChdUyxf0ZfQG9Fr_QIsTa0=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "明艳国风新娘妆「吉祥如意焊身上」——国风吉祥寓意命名，婚宴场景讨喜。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2915900000000009014a30",
+      "title": "泰式新娘妆干货｜课堂笔记整理✅新手化",
+      "author": "努力学化妆的栗子🌰",
+      "date": "2026-12-21",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b2915900000000009014a30?xsec_token=ABaqPym9VpCv9biPzYAYeDZMC4BKOW-oRQz4Ez0ykt0Rs=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "泰式新娘妆干货课堂笔记整理——泰式新娘妆是新兴细分，笔记体高收藏。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b290108000000000d007c99",
+      "title": "一眼心动｜干净淡颜新娘妆太适合我了",
+      "author": "北京化妆师Ella（💌不回哦）",
+      "date": "2026-12-21",
+      "likes": 15,
+      "url": "https://www.xiaohongshu.com/explore/6b290108000000000d007c99?xsec_token=ABaqPym9VpCv9biPzYAYeDZH_gSB43w9MHWrB8opNbUwM=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "「干净淡颜新娘妆」——淡颜系新娘需求明确，反浓妆趋势。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b27a826000000000d007d3a",
+      "title": "上海婚礼试妆💒贵气千金妆也太出片了！ ！",
+      "author": "蓝天（约妆版）",
+      "date": "2026-12-20",
+      "likes": 4,
+      "url": "https://www.xiaohongshu.com/explore/6b27a826000000000d007d3a?xsec_token=ABVWiZ5gXy4qgET_uwa0u_zAulBROzgjiQK7PBRmpsbyU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "上海婚礼试妆「贵气千金妆太出片」——千金妆+出片是试妆转化关键词。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d6660000000009018516",
+      "title": "粉色新中式晨袍妆造",
+      "author": "👑 化妆师｜KK",
+      "date": "2026-12-22",
+      "likes": 2,
+      "url": "https://www.xiaohongshu.com/explore/6b29d6660000000009018516?xsec_token=ABaqPym9VpCv9biPzYAYeDZCue8qtz4SgLV5E_So4R1pQ=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "粉色新中式晨袍妆造——晨袍环节妆造是婚礼跟妆的细分场景。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b27e536000000002a0058e6",
+      "title": "能不能把新中式妆造焊死在脸上！",
+      "author": "一颗小甜崽🍯",
+      "date": "2026-12-20",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b27e536000000002a0058e6?xsec_token=ABVWiZ5gXy4qgET_uwa0u_zDMnwwnn3BqVmSGc2U7Taqo=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "「能不能把新中式妆造焊死在脸上」——消费者对新中式的热情信号。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b27c31e000000000901a434",
+      "title": "广州订婚妆｜温柔新中式百合造型太耐看✨",
+      "author": "广州佛山上新娘跟妆｜千金妆",
+      "date": "2026-12-20",
+      "likes": 16,
+      "url": "https://www.xiaohongshu.com/explore/6b27c31e000000000901a434?xsec_token=ABVWiZ5gXy4qgET_uwa0u_zPg2RmK_uLTUSYGvNr-ScNk=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "广州订婚妆温柔新中式百合造型——订婚宴百合元素造型提案。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2692e5000000000602411f",
+      "title": "是很有春日感的新中式妆造🌷",
+      "author": "郑州新娘跟妆-瑞希造型",
+      "date": "2026-12-19",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b2692e5000000000602411f?xsec_token=ABm9dInc-QitpfEmeDqrGwYqvmx8hp9kx2Y5QV1-JcsuU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "春日感新中式妆造——季节感妆造提案思路。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29dc3b0000000012039897",
+      "title": "求妆造店推荐做黛玉！！",
+      "author": "渺渺枕春寒",
+      "date": "2026-12-22",
+      "likes": 3,
+      "url": "https://www.xiaohongshu.com/explore/6b29dc3b0000000012039897?xsec_token=ABaqPym9VpCv9biPzYAYeDZJgjamcd9k6IifnObZmtj1E=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "「求妆造店推荐做黛玉」——黛玉妆（红楼梦仿妆）需求信号，古风细分热点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29da75000000002a00c5e1",
+      "title": "开封冬季毛绒绒明制比甲妆造！真的好美呀",
+      "author": "开封大宋梦华汉服妆造",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29da75000000002a00c5e1?xsec_token=ABaqPym9VpCv9biPzYAYeDZOGzmtTfjBvXqFXJrM0OwHk=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "开封冬季毛绒绒明制比甲妆造——冬季汉服妆造保暖+美观结合，地域店案例。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29cb6e000000002a00e390",
+      "title": "在西安耗时1.5h的女帝明制汉服妆造…",
+      "author": "西安摄影师笙笙",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29cb6e000000002a00e390?xsec_token=ABaqPym9VpCv9biPzYAYeDZAuaPrvq7blLSd2Cc3smtKU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "西安1.5h女帝明制汉服妆造——「女帝/大明贵女」明制妆造是西安旅拍热点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29caaf0000000028013aa4",
+      "title": "大明贵女‼️西安明制妆造shā疯了",
+      "author": "西安摄影师笙笙",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29caaf0000000028013aa4?xsec_token=ABaqPym9VpCv9biPzYAYeDZB5LYPyXVfzpo9bTRxb9UkE=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "「大明贵女‼️西安明制妆造shā疯了」——明制贵女风热度验证。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b297b8600000000150260d4",
+      "title": "冬天太适合明制妆造了",
+      "author": "一鸣📷",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b297b8600000000150260d4?xsec_token=ABaqPym9VpCv9biPzYAYeDZLOcIF1w5BchJqbRwOrm__U=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "「冬天太适合明制妆造了」——冬季明制汉服妆造季节匹配。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d727000000000d03104a",
+      "title": "好喜欢这种富贵千金风的汉服妆造啊❗❗❗",
+      "author": "横店窝边草摄影工作室",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29d727000000000d03104a?xsec_token=ABaqPym9VpCv9biPzYAYeDZLYzrukSIpKqOB5XD3EDO9Q=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "富贵千金风汉服妆造——横店摄影工作室出品，千金风与汉服融合。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d65500000000160093f0",
+      "title": "这种唐风妆造值多少钱啊？",
+      "author": "横店窝边草摄影工作室",
+      "date": "2026-12-22",
+      "likes": 3,
+      "url": "https://www.xiaohongshu.com/explore/6b29d65500000000160093f0?xsec_token=ABaqPym9VpCv9biPzYAYeDZH9DHlmkoTHsknxqe8I3eSA=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "「这种唐风妆造值多少钱」——消费者定价讨论帖，唐风妆造市场价格信号。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29d8c2000000000e0002af",
+      "title": "粉粉嫩嫩的簪花～",
+      "author": "繁花 古风饰品（勿连赞）",
+      "date": "2026-12-22",
+      "likes": 6,
+      "url": "https://www.xiaohongshu.com/explore/6b29d8c2000000000e0002af?xsec_token=ABaqPym9VpCv9biPzYAYeDZPQEhGAIWsFJZFWn_oorK7A=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "sort_source": "latest",
+      "cats": [
+        "发型",
+        "古风汉服"
+      ],
+      "point": "粉色簪花头饰——簪花围热潮延续，古风饰品搭配需求。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29cc9d000000001003c909",
+      "title": "卫视主持人妆造",
+      "author": "思思艺人化妆师",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29cc9d000000001003c909?xsec_token=ABaqPym9VpCv9biPzYAYeDZDCYSNvl-X4WwBoHkGbW7d8=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "sort_source": "latest",
+      "cats": [
+        "教程"
+      ],
+      "point": "卫视主持人妆造——艺人/主持人妆造细分赛道，专业化妆师作品展示。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6ad04568000000001802ea07",
+      "title": "我太太太想教人化妆了！！",
+      "author": "小咕美妆（关教）",
+      "date": "2026-10-15",
+      "likes": 200295,
+      "url": "https://www.xiaohongshu.com/explore/6ad04568000000001802ea07?xsec_token=ABLIChYv3pp3Vjv9TS03xuESvqKh00XLO3BwXIhjQV9Q0=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "20万赞新手全妆教程——「太想教人化妆了」人设式标题+包教包会姿态是妆教账号的流量密码。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b0c1213000000002b03e769",
+      "title": "肉塌鼻修容开智❗️拒绝越修越大❗️超详细跟练",
+      "author": "被告张三",
+      "date": "2026-11-29",
+      "likes": 124534,
+      "url": "https://www.xiaohongshu.com/explore/6b0c1213000000002b03e769?xsec_token=AB-AU5aLjosCBb87NSz04pYP5IPZ5H_121-abRMQxMUgY=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "肉塌鼻修容单点突破，「修容开智/拒绝越修越大」痛点式标题互动极高，可拆成系列。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6afd5914000000002b03b214",
+      "title": "正确的化妆顺序！有哪些步骤可以省略？？",
+      "author": "爱化妆的陈陈",
+      "date": "2026-11-18",
+      "likes": 114547,
+      "url": "https://www.xiaohongshu.com/explore/6afd5914000000002b03b214?xsec_token=AB0i08HNkG3Qi-5SBLOqeEpQIBQif2m8aob2dC4vetaYw=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "化妆顺序+哪些步骤可省略——新手高频疑问的答疑式选题，天然高收藏。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b17dc14000000000b0075f5",
+      "title": "‼️眼影画完像被人打了两拳…看这条啊！！！",
+      "author": "龙宝",
+      "date": "2026-12-08",
+      "likes": 98000,
+      "url": "https://www.xiaohongshu.com/explore/6b17dc14000000000b0075f5?xsec_token=ABDApV6WacIHaR9j_gyGcDUq3J2GW5cHcL2vNIwOiOi_8=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "用「眼影画完像被打了」失败案例做钩子教晕染，痛点共鸣+解法结构。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6af8472d000000002a02c2c5",
+      "title": "贵女感妆教💄｜秋冬高级感妆容",
+      "author": "化妆师瑞内Renee",
+      "date": "2026-11-14",
+      "likes": 91000,
+      "url": "https://www.xiaohongshu.com/explore/6af8472d000000002a02c2c5?xsec_token=ABNMCgKQ9yNlz4Nu7Np7Iilc2TQcNkTFp8IJs9y_XylYA=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程",
+        "新娘·新中式"
+      ],
+      "point": "「贵女感/秋冬高级感」是当下热门审美关键词，专业化妆师出品，可作客片提案风格模板。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b0d4c1d000000002903c6af",
+      "title": "全员进入冷都女时代🖤5min妆教来袭",
+      "author": "玉鱼子",
+      "date": "2026-11-30",
+      "likes": 83000,
+      "url": "https://www.xiaohongshu.com/explore/6b0d4c1d000000002903c6af?xsec_token=ABY2ie6X-Xy-hzmego39Uj52PrG8N0cP1AsmMSsyqcodc=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "「冷都女」人设妆容趋势+5min快速妆教，热词标题承接流量。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6ae08f7f0000000035024e7b",
+      "title": "5min妆教丨韩系氛围妆🩷淡淡的 就韩韩的～",
+      "author": "小厘的厘（内双版）",
+      "date": "2026-10-27",
+      "likes": 71000,
+      "url": "https://www.xiaohongshu.com/explore/6ae08f7f0000000035024e7b?xsec_token=AB43KrfukjA9rBu5X9bfsu_cZ9FXhBzz29HJWIhwa4Ka8=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "韩系氛围妆「淡淡的就韩韩的」，轻淡审美是日常妆主流需求。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b21016c0000000014022b82",
+      "title": "8min全妆跟练！清冷韩系冷都女 淡颜换头级别",
+      "author": "煎饼🥞",
+      "date": "2026-12-15",
+      "likes": 69000,
+      "url": "https://www.xiaohongshu.com/explore/6b21016c0000000014022b82?xsec_token=AB0aFBWa0f8_EuMmGJydvDxmcxTnxwIHdn-phRKRwLB8A=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "8min全妆跟练+「淡颜换头级别」反差承诺，清冷韩系冷都女主题完播率高。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b06b5f8000000002b01c137",
+      "title": "原来化妆师不这样画底妆！",
+      "author": "慧媛🌞",
+      "date": "2026-11-25",
+      "likes": 68000,
+      "url": "https://www.xiaohongshu.com/explore/6b06b5f8000000002b01c137?xsec_token=AB5Z9-vxQGOTn7gzjHIhnu9NLnGMSX3XzJM0U8wMgGGzs=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "底妆",
+        "教程"
+      ],
+      "point": "「原来化妆师不这样画底妆」 insider视角揭示专业与业余差异，认知反转钩子。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b0aa3c8000000002303ee72",
+      "title": "【韩系淡颜妆】教程来啦",
+      "author": "小咕美妆（关教）",
+      "date": "2026-11-28",
+      "likes": 65000,
+      "url": "https://www.xiaohongshu.com/explore/6b0aa3c8000000002303ee72?xsec_token=ABxYW8Qr0rZHO9qowYolnG4O0uZeBiq1fWBY3boQ_QVOg=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "韩系淡颜妆教程，与冷都女/氛围妆同趋势，可矩阵化选题。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b07d109000000001603ca6a",
+      "title": "悲悯天鹅完整妆发过程",
+      "author": "八尺咸鱼",
+      "date": "2026-11-26",
+      "likes": 59000,
+      "url": "https://www.xiaohongshu.com/explore/6b07d109000000001603ca6a?xsec_token=ABufbR4neJfu5OQphbxYeoe9kQ0RRd2F9uMbdufevY37c=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程",
+        "发型"
+      ],
+      "point": "「悲悯天鹅」完整妆发过程实录5.9万赞——全过程记录建立专业信任感。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2514a4000000002801310d",
+      "title": "🧨想年前冲刺变美｜反复练这一个妆就够了‼️",
+      "author": "龙宝",
+      "date": "2026-12-18",
+      "likes": 59000,
+      "url": "https://www.xiaohongshu.com/explore/6b2514a4000000002801310d?xsec_token=ABgHhoUlSeppNMF8qLvh4vaWwUkkMRfcBt0gh-AfviliY=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "教程"
+      ],
+      "point": "「年前冲刺变美/反复练这一个妆就够」——节点性变美需求+极简承诺，档期营销模板。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b13d8ff000000000901c5b1",
+      "title": "新手建模感眼妆教程跟练版",
+      "author": "郑朕朕",
+      "date": "2026-12-05",
+      "likes": 51000,
+      "url": "https://www.xiaohongshu.com/explore/6b13d8ff000000000901c5b1?xsec_token=ABzR_IyWWVvDOeul7F8Qx4mdyNCojgtmc2s7MKtQzje_E=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "「建模感」眼妆是热门新词，跟练版强化教学属性。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6aeeb7b3000000001500e453",
+      "title": "跟你们会换头的拼了",
+      "author": "冬天要走_",
+      "date": "2026-11-07",
+      "likes": 41000,
+      "url": "https://www.xiaohongshu.com/explore/6aeeb7b3000000001500e453?xsec_token=ABgxGhIgtgY6DkfT5_AarHDmU7tXx4xYt4OhEU9_BCsgQ=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「跟你们会换头的拼了」——换头式妆前妆后反差挑战，4万赞。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6af993da000000002b0008a4",
+      "title": "我化妆是不是太夸张了……",
+      "author": "保护熊大！！",
+      "date": "2026-11-15",
+      "likes": 40000,
+      "url": "https://www.xiaohongshu.com/explore/6af993da000000002b0008a4?xsec_token=ABVwHStm7NQuu274SUvJ-uS-TifeRke9J6bDLyhV7yfz8=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「我化妆是不是太夸张了」浓妆反差展示，争议式标题引评论互动。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b13d092000000000901a666",
+      "title": "当我化妆开智后",
+      "author": "茶茶-广州约妆",
+      "date": "2026-12-05",
+      "likes": 53000,
+      "url": "https://www.xiaohongshu.com/explore/6b13d092000000000901a666?xsec_token=ABzR_IyWWVvDOeul7F8Qx4mdMiMctK7PzICkf6_KkqF-o=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "cats": [
+        "变妆",
+        "教程"
+      ],
+      "point": "「当我化妆开智后」妆前妆后对比梗，广州约妆账号借此获客——化妆师可直接借鉴的引流模板。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b23ca25000000000902d086",
+      "title": "在南昌做到了满意的女改男汉服妆造",
+      "author": "懒鼠算了",
+      "date": "2026-12-17",
+      "likes": 35000,
+      "url": "https://www.xiaohongshu.com/explore/6b23ca25000000000902d086?xsec_token=ABZmZpLMsZaSovEndAJNn5QJipV7m20XusUfbpTQ6_quI=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "古风汉服",
+        "变妆"
+      ],
+      "point": "女改男汉服妆造3.5万赞——跨性别反差 niche 内容，汉服体验馆可借鉴。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6ad0a5e50000000018005c53",
+      "title": "中式清冷俊美感妆容分享",
+      "author": "黑贝果教主",
+      "date": "2026-10-15",
+      "likes": 5947,
+      "url": "https://www.xiaohongshu.com/explore/6ad0a5e50000000018005c53?xsec_token=ABLIChYv3pp3Vjv9TS03xuEUclUl9g6zkKLeAamDYQgDU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "video",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "中式清冷俊美感妆容——新中式审美分支，差异化提案方向。",
+      "confidence": "verified"
+    },
+    {
+      "id": "6acb7c8d0000000015009b56",
+      "title": "半小时车上手搓的演出妆",
+      "author": "小圆日记",
+      "date": "2026-10-11",
+      "likes": 11000,
+      "url": "https://www.xiaohongshu.com/explore/6acb7c8d0000000015009b56?xsec_token=ABQ3aet4lQzMpPgwulckEzo4oOffPEc6lKNtiIKcDcfhM=&xsec_source=pc_search",
+      "platform": "xhs",
+      "note_type": "normal",
+      "cats": [
+        "教程"
+      ],
+      "point": "半小时车上手搓演出妆——限时场景化妆挑战，实用+戏剧性兼具。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720884552524530149",
+      "title": "等我赶上末班车来撕你了🚌 #年末聚会穿搭没有对手#变装",
+      "author": "糖心蛋",
+      "date": "2026-12-21",
+      "likes": 97448,
+      "url": "https://www.douyin.com/video/7720884552524530149",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「等我赶上末班车来撕你了」年末聚会变装9.7万赞——年末节点+台词式转场模板。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721684481006210191",
+      "title": "香葱还是香油？\nyc@阿小朵 #变装 #转场 #潮妆研究所 #贵气千金妆",
+      "author": "脑吴",
+      "date": "2026-12-21",
+      "likes": 44507,
+      "url": "https://www.douyin.com/video/7721684481006210191",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「香葱还是香油」对话式转场+贵气千金妆3.9万赞，阿小朵原声被大量模仿。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721742795790280118",
+      "title": "你不出片啊其实就是因为你不够“装”！ #变妆前后 #美丽女人 #出片",
+      "author": "qiqi小琪",
+      "date": "2026-12-21",
+      "likes": 5517,
+      "url": "https://www.douyin.com/video/7721742795790280118",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「你不出片就是因为不够装」——出片痛点标题+妆前妆后反差。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721710255192927589",
+      "title": "圣诞神妆解冻..🎄我全家都在蹲的妆造全跟练！小圆这次造型完全请神上身了哇🤤美晕了！#单眼皮化妆 #张元英仿妆 #上镜发型",
+      "author": "白子的脑子",
+      "date": "2026-12-21",
+      "likes": 1699,
+      "url": "https://www.douyin.com/video/7721710255192927589",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "圣诞+张元英仿妆全跟练，单眼皮细分；「全家都在蹲」期待式标题。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721709705245038537",
+      "title": "34岁宝妈送完孩子干完家务，每天花10分钟画一个出门小淡妆，如果你还是无效化妆的或者画妆嫌老嫌脏的，一定去跟练这个韩系减龄妆，妆感自然清透显年轻，还很百搭，全程无美颜无滤镜原相机拍摄……#分享一下我的漂亮妆容教程 #新手万能淡妆 #宝妈化妆 #方圆脸妆容 #妆前妆后 @DOU+小助手 @DOU+上热门 @抖音小助手",
+      "author": "丹丹的轻妆日记💄",
+      "date": "2026-12-21",
+      "likes": 1619,
+      "url": "https://www.douyin.com/video/7721709705245038537",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "34岁宝妈人设+10分钟韩系减龄淡妆，切「无效化妆/嫌老嫌脏」痛点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721683059409850085",
+      "title": "超适合圣诞秋冬的公主头盘发教程🎀 其实很简单 大家可以根据自己的头型和喜好做一些调整～#编发教程 #盘发教程 #手残党也能学会的盘发 #秋冬发型 #圣诞发型",
+      "author": "菜菜的咸鱼",
+      "date": "2026-12-21",
+      "likes": 1187,
+      "url": "https://www.douyin.com/video/7721683059409850085",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "圣诞秋冬公主头盘发教程，「手残党」低门槛标签+节点匹配。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721683673066988785",
+      "title": "等老娘补完妆就来撕了你 #妆前妆后 #变装 #妆容分享 #反差 #萌妹子 @抖音小助手 @抖音Dou+上热门",
+      "author": "小冷怕热",
+      "date": "2026-12-21",
+      "likes": 1021,
+      "url": "https://www.douyin.com/video/7721683673066988785",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「等老娘补完妆就来撕了你」——补妆反差模板的跟风扩散样本。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721625617464975227",
+      "title": "#古风妆造 #素人爆改化妆",
+      "author": "小臭🐟烂🦐（化妆师版）",
+      "date": "2026-12-21",
+      "likes": 658,
+      "url": "https://www.douyin.com/video/7721625617464975227",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "化妆师版素人爆改古风妆造，职业人设+爆改流量双标签。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721621793027013312",
+      "title": "真实的化妆视频才会有参考意义！#新手化妆教程 #普通人化妆 #化妆分享 #原相机化妆 #妆教",
+      "author": "嘉嘉美妆.（招收）",
+      "date": "2026-12-21",
+      "likes": 106,
+      "url": "https://www.douyin.com/video/7721621793027013312",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "「真实的化妆视频才有参考意义」原相机无美颜妆教，信任感人设。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721631008189399139",
+      "title": "新娘跟妆看你最喜欢哪一套👰 #婚纱造型妆容#新娘跟妆#婚礼跟妆现场#南京化妆师",
+      "author": "Cc（婚礼跟妆版）",
+      "date": "2026-12-21",
+      "likes": 17,
+      "url": "https://www.douyin.com/video/7721631008189399139",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "「看你最喜欢哪一套」互动式客片展示，南京跟妆地域获客。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721332265825195430",
+      "title": "你到底在为谁等待～#变妆#氛围感#转场#反差（yc：@阿小朵 ）",
+      "author": "糖周",
+      "date": "2026-12-20",
+      "likes": 320317,
+      "url": "https://www.douyin.com/video/7721332265825195430",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "糖周31.8万赞标杆：「你到底在为谁等待」BGM氛围转场。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721314750554154233",
+      "title": "圣诞预告 #圣诞 #变装",
+      "author": "半口小希",
+      "date": "2026-12-20",
+      "likes": 132342,
+      "url": "https://www.douyin.com/video/7721314750554154233",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "圣诞变装预告13万赞——节日节点提前预热玩法。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721345166804495955",
+      "title": "我见到你第一眼就知道你是我的菜 #变装 #美丽坏女人 #冷感千金妆 #斩女妆",
+      "author": "咚鱼",
+      "date": "2026-12-20",
+      "likes": 41057,
+      "url": "https://www.douyin.com/video/7721345166804495955",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「冷感千金妆/斩女妆」风格词+台词转场4万赞。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721307528928602560",
+      "title": "看博三师姐5秒换头 （重发一次）#热门 #变妆前后对比 #美妆百万新星计划 #热门小助手 #妆容分享",
+      "author": "唱唱",
+      "date": "2026-12-20",
+      "likes": 18711,
+      "url": "https://www.douyin.com/video/7721307528928602560",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「博三师姐5秒换头」高学历人设反差，1.9万赞。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721221507121239459",
+      "title": "好喜欢我的妆造吖₍^˶ ╸𖥦 ╸˵^₎ #汉服 #妆造 #明制汉服",
+      "author": "文文汉服妆造",
+      "date": "2026-12-20",
+      "likes": 1105,
+      "url": "https://www.douyin.com/video/7721221507121239459",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "明制汉服妆造师自展示，颜文字萌系文案拉近距离。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721348184350776486",
+      "title": "新手全妆跟练❗️｜网感上镜妆～ #新手化妆教程 #妆容跟练 #美妆宝藏 #我的暖冬圣诞妆容",
+      "author": "恰好心动了",
+      "date": "2026-12-20",
+      "likes": 251,
+      "url": "https://www.douyin.com/video/7721348184350776486",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "新手全妆跟练「网感上镜妆」，暖冬圣诞妆容标签蹭节点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721333537672103010",
+      "title": "05后化妆师爆改客妹的一天 #妆造#南京市妆",
+      "author": "金陵阿离",
+      "date": "2026-12-20",
+      "likes": 148,
+      "url": "https://www.douyin.com/video/7721333537672103010",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "05后化妆师爆改客妹日常vlog，年轻职业人设+南京地域。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721313615110223707",
+      "title": "凤凰古城爆🔥汉服妆造合集来啦‼️。你最喜欢哪一套#汉服妆造 #写真 #凤凰古城 #汉服 #合集",
+      "author": "化妆师小梨🌼",
+      "date": "2026-12-20",
+      "likes": 68,
+      "url": "https://www.douyin.com/video/7721313615110223707",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "凤凰古城汉服妆造合集——地域旅拍合集式内容。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721301196376485530",
+      "title": "纵有倾城色 不换莫雪鸢。#莫雪鸢 #清冷感古风 #汉服 #苏州妆造 #织梦人妆造",
+      "author": "织梦人妆造",
+      "date": "2026-12-20",
+      "likes": 63,
+      "url": "https://www.douyin.com/video/7721301196376485530",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "莫雪鸢（美人心计）角色仿妆，清冷感古风+苏州妆造。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721245539412539007",
+      "title": "想让大家帮忙看看我试的这个妆怎么样。#新娘妆造分享 #太原新娘跟妆 #婚礼化妆师",
+      "author": "小李的化妆日记",
+      "date": "2026-12-20",
+      "likes": 39,
+      "url": "https://www.douyin.com/video/7721245539412539007",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "试妆「大家帮忙看看」求助式互动，太原跟妆获客帖。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720969385380515578",
+      "title": "纹理感香蕉夹低马尾教程～很简单！#香蕉夹 #香蕉夹用法 #发型教程 #低马尾 #低马尾这样扎好看",
+      "author": "小眼镜扎个头",
+      "date": "2026-12-19",
+      "likes": 262979,
+      "url": "https://www.douyin.com/video/7720969385380515578",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "香蕉夹纹理感低马尾26万赞——发饰用法教程是发型流量王。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720578351815003435",
+      "title": "#猫耳朵发型 ，来学！",
+      "author": "陈圆圆超可爱23号玛丽黛佳种籽气垫破价补",
+      "date": "2026-12-19",
+      "likes": 99915,
+      "url": "https://www.douyin.com/video/7720578351815003435",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "猫耳朵发型9.9万赞，萌系盘发短句标题「来学！」。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720941099238429779",
+      "title": "有什么事补完妆再说#化妆前后反差挑战 #长相基础化妆不基础 #反差感拉满",
+      "author": "让我乔乔",
+      "date": "2026-12-19",
+      "likes": 78847,
+      "url": "https://www.douyin.com/video/7720941099238429779",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「有什么事补完妆再说」7.8万赞，补妆反差模板源头之一。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720849824674025107",
+      "title": "突然间神马都变了 #变妆 #反差#素颜秒变千金氛围感妆造  #我想我不够好梦幻转场 #氛围感",
+      "author": "安睿祁",
+      "date": "2026-12-19",
+      "likes": 21559,
+      "url": "https://www.douyin.com/video/7720849824674025107",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "素颜秒变千金氛围感妆造，「我想我不够好」梦幻转场2.2万赞。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720910398061474993",
+      "title": "教会0基础新手学会化妆的保姆级教程！60分钟巨详细化妆技巧分享！无美颜且真实！下次化妆打开这个视频跟着画就好！包会的#新手化妆教程 #零基础学化妆 #新手化妆技巧 #变美小技巧 #普通人化妆 @DOU+上热门小助手 @DOU+小助手 @抖音小助手 @DOU+上热门",
+      "author": "爱化妆的芳芳",
+      "date": "2026-12-19",
+      "likes": 19969,
+      "url": "https://www.douyin.com/video/7720910398061474993",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "60分钟无美颜保姆级新手全妆教程，「包会的」承诺式长视频。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720982259793161058",
+      "title": "在家丑关我约会什么事！ ✨ 有不明白的地方大家可以在评论区提问\n如果想变帅又不知道从哪里开始，也可以把照片发在评论区，我会认真回复每一条的\n你们都是卡在哪一步了？可以在评论区告诉我 \n#新手化妆教程 #男生变帅 #大学生 #男生发型 #真实生活分享计划",
+      "author": "大大锟kk",
+      "date": "2026-12-19",
+      "likes": 12945,
+      "url": "https://www.douyin.com/video/7720982259793161058",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "男生化妆「在家丑关我约会什么事」，评论区照片诊断互动玩法。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720829007574610850",
+      "title": "#小发饰搞定新年发型 #手残党也能学会的发型 #日常盘发 #简单好看扎发教学",
+      "author": "鑫禾发饰",
+      "date": "2026-12-19",
+      "likes": 2407,
+      "url": "https://www.douyin.com/video/7720829007574610850",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "小发饰搞定新年发型——新年节点+发饰种草结合。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721012238467559379",
+      "title": "只有这种妆造才值得我做两小时高铁到杭州。杭州神仙妆造美成立绘了#汉服造型 #神仙妆造#杭州妆造#汉服 #汉服美学",
+      "author": "椰子汁",
+      "date": "2026-12-19",
+      "likes": 288,
+      "url": "https://www.douyin.com/video/7721012238467559379",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "「值得坐两小时高铁去杭州」神仙妆造——消费者口碑式传播信号。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721007955584605177",
+      "title": "爱惨了我的众新娘妆容！！越来越极简主义\n婚礼当天不需要太多饰品来修饰自己 \n#深圳跟妆  #新娘妆造 #美到发光的新娘👰 #高级感新娘 #有辨识度的美",
+      "author": "aura •美妆工作室",
+      "date": "2026-12-19",
+      "likes": 170,
+      "url": "https://www.douyin.com/video/7721007955584605177",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "极简主义新娘「婚礼当天不需要太多饰品」，反繁复趋势。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720976429139234099",
+      "title": "化妆，皮肤没什么大问题，唯一的烦恼是脸和脖子差了不止一个色号，像似戴个领口显出来的，特别明显。其实不用换更白的粉底去追，思路应该是调色：把脸上那些脏色去掉、把肤色一圈圈匀净，脸干净了自然就会显白，脖子也不用追着涂厚一层的化妆思路教程来了✨#生活妆 #新手化妆教程 #零基础学化妆 #普通人化妆 #伪妆大师",
+      "author": "进化论伪妆大师",
+      "date": "2026-12-19",
+      "likes": 29,
+      "url": "https://www.douyin.com/video/7720976429139234099",
+      "platform": "douyin",
+      "cats": [
+        "底妆"
+      ],
+      "point": "脸脖色差痛点科普：不用换更白粉底去追，方案型干货。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720566204079716475",
+      "title": "先等我换个头～ #变装 #妆前妆后 #反差 #黄黑皮 #长相基础化妆不基础",
+      "author": "kk张",
+      "date": "2026-12-18",
+      "likes": 847595,
+      "url": "https://www.douyin.com/video/7720566204079716475",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "kk张83.6万赞「先等我换个头」，黄黑皮反差顶级标杆。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720593674471987087",
+      "title": "笑得花枝乱颤 醉在君王怀。回复 @荔枝大王的评论 都让我单独发这一张。妲己：@AAAyu阿玉 纣王我#纣王妲己 #古风cos #张馨予苏妲己 #氛围感#汉服",
+      "author": "墨瞳Kivii_qwq（求关注版）",
+      "date": "2026-12-18",
+      "likes": 756656,
+      "url": "https://www.douyin.com/video/7720593674471987087",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服",
+        "变妆"
+      ],
+      "point": "纣王妲己古风CP 75.7万赞，评论区点单式单独发片互动。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720599797716413410",
+      "title": "🧨年前冲刺变美！！只反复练这一个妆就够了！！全年度最值得新手跟练的视频来了！！！！#春节变美冲刺班 #新手化妆教程 #化妆干货 #全妆跟练 #化妆开智",
+      "author": "龙宝",
+      "date": "2026-12-18",
+      "likes": 241675,
+      "url": "https://www.douyin.com/video/7720599797716413410",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "「春节变美冲刺班」24万赞——年前节点营销模板，只练一个妆的聚焦卖点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720611464210332901",
+      "title": "你的不经意 #你的不经意变装挑战 #变装 #转场 #双人转场",
+      "author": "程寻",
+      "date": "2026-12-18",
+      "likes": 225994,
+      "url": "https://www.douyin.com/video/7720611464210332901",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「你的不经意」双人转场22.6万赞，BGM挑战矩阵。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719842139382746406",
+      "title": "请停止❌修容依赖！正确的修容思路解决80%妆容问题！！ #修容 #化妆 #变美",
+      "author": "昊昊超级了不起",
+      "date": "2026-12-18",
+      "likes": 123283,
+      "url": "https://www.douyin.com/video/7719842139382746406",
+      "platform": "douyin",
+      "cats": [
+        "教程",
+        "底妆"
+      ],
+      "point": "「停止修容依赖」12.3万赞，正确修容思路纠偏式科普。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720520322403493988",
+      "title": "何必一厢旧梦悠悠苦我心。#古风夜摄 #橙光游戏 #古装造型",
+      "author": "Corazon",
+      "date": "2026-12-18",
+      "likes": 81258,
+      "url": "https://www.douyin.com/video/7720520322403493988",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "古风夜摄×橙光游戏古装造型8.1万赞，影游联动审美。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720653102337286330",
+      "title": "又是一款婚礼当天的造型教程 #新娘女明星既视感 #杰子老师 #杰式氛围感 #杰式美学 #教程",
+      "author": "杰子🖤(进修9️⃣🈷️报名中",
+      "date": "2026-12-18",
+      "likes": 1053,
+      "url": "https://www.douyin.com/video/7720653102337286330",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "婚礼当天造型教程「新娘女明星既视感」，讲师IP系列课。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720551550327112419",
+      "title": "是Angelababy ？还是古力娜扎！#妆造还原美貌 #化妆师换头术 #财阀千金发型 #氛围感拉满 #权威建模妆",
+      "author": "长沙化妆师Vivi（独一美妆）",
+      "date": "2026-12-18",
+      "likes": 471,
+      "url": "https://www.douyin.com/video/7720551550327112419",
+      "platform": "douyin",
+      "cats": [
+        "变妆",
+        "发型"
+      ],
+      "point": "「是Angelababy还是古力娜扎」明星仿妆换头+财阀千金发型。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720545827341333120",
+      "title": "南京约妆｜韩系淡颜婴儿弯睫毛妆容分享 #化妆前后反差分享 #化妆前后反差分享 #约妆 #氛围感睫毛 #婴儿弯睫毛",
+      "author": "南京梨子造型（领证/订婚版）",
+      "date": "2026-12-18",
+      "likes": 7,
+      "url": "https://www.douyin.com/video/7720545827341333120",
+      "platform": "douyin",
+      "cats": [
+        "眼妆"
+      ],
+      "point": "韩系淡颜「婴儿弯睫毛」技法分享，南京约妆地域标签。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720232314614224369",
+      "title": "【妆教已出】淡颜必吃化妆开智前vs开智后 （转场参考@翻新酱 @无敌欧 ）#氛围感妆容 #韩妆 #化妆开智 #美妆宝藏 #新手彩妆必学",
+      "author": "玉鱼子",
+      "date": "2026-12-17",
+      "likes": 288252,
+      "url": "https://www.douyin.com/video/7720232314614224369",
+      "platform": "douyin",
+      "cats": [
+        "变妆",
+        "教程"
+      ],
+      "point": "「化妆开智前vs后」28.7万赞，淡颜韩妆梗+「妆教已出」导流转化。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720147760258861430",
+      "title": "你喜欢哪一套？ #擦粉舞变装挑战 #热点趋势策划人 #抖音玩法合伙人计划 #抖舞玩法模范生 #抖音潮流舞蹈大赛",
+      "author": "杨豆豆SmiLe",
+      "date": "2026-12-17",
+      "likes": 27899,
+      "url": "https://www.douyin.com/video/7720147760258861430",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "擦粉舞变装挑战2.8万赞，平台潮流舞蹈玩法跟进。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720118885094112186",
+      "title": "4500没有跟妆，各位化妆师凭良心评价下。#备婚 #婚妆 #备婚踩雷 #找化妆师 #你们也遇到过这种情况吗 @DOU+上热门 @DOU+小助手 @抖加🔥上热门🔥dou+🔥热点宝 @抖音热点 @抖音小助手",
+      "author": "喀什馕妹子🧇",
+      "date": "2026-12-17",
+      "likes": 11346,
+      "url": "https://www.douyin.com/video/7720118885094112186",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "「4500没有跟妆」行业定价讨论1.1万赞，备婚踩雷话题高互动。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720225154395082019",
+      "title": "备婚收藏|方圆脸新娘5套婚礼造型都美翻啦。 #备婚日常 #新娘造型 #杭州婚礼跟妆 #试妆 #妆面造型",
+      "author": "素里造型化妆师单单(跟妆预订中)",
+      "date": "2026-12-17",
+      "likes": 7183,
+      "url": "https://www.douyin.com/video/7720225154395082019",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "方圆脸新娘5套婚礼造型——脸型×新娘试妆收藏型内容。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720276911259513763",
+      "title": "洛阳妆造 我恨你！！#洛阳妆造 #踩雷 #妆造避雷",
+      "author": "小碗甜心",
+      "date": "2026-12-17",
+      "likes": 5859,
+      "url": "https://www.douyin.com/video/7720276911259513763",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "洛阳妆造避雷帖5859赞——消费者决策信号，地域店口碑风险。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719817413059492346",
+      "title": "你给我等着… #拉拜诗无尽海  #变装 #烟熏妆 #女大学生 #妆前妆后",
+      "author": "江鱼礼礼",
+      "date": "2026-12-16",
+      "likes": 1230335,
+      "url": "https://www.douyin.com/video/7719817413059492346",
+      "platform": "douyin",
+      "cats": [
+        "变妆",
+        "眼妆"
+      ],
+      "point": "江鱼礼礼122.9万赞烟熏妆变装，本批顶级标杆。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719825316365077770",
+      "title": "狂甩不乱！30s搞定完美披肩发！ #发型",
+      "author": "chilly香菜",
+      "date": "2026-12-16",
+      "likes": 260874,
+      "url": "https://www.douyin.com/video/7719825316365077770",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "「狂甩不乱！30s搞定完美披肩发」25.9万赞，实用速成发型。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719836028538435327",
+      "title": "只要你说快到我身边来～ #eyepony四十四次日落 #mejalo #伪素颜妆 #伪素颜 #变妆",
+      "author": "我不是绘梨",
+      "date": "2026-12-16",
+      "likes": 176312,
+      "url": "https://www.douyin.com/video/7719836028538435327",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "伪素颜妆变妆17.6万赞，「伪素颜」风格词+转场。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719841839105302655",
+      "title": "阳朔汉服的氛围感独一无二！#阳朔 #阳朔旅拍 #汉服 #连天都不忍再反对",
+      "author": "素素",
+      "date": "2026-12-16",
+      "likes": 15539,
+      "url": "https://www.douyin.com/video/7719841839105302655",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "阳朔汉服旅拍氛围感1.5万赞，地域旅拍样板。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719754837211461219",
+      "title": "红楼一梦 又见黛玉。@西影扶苏写真馆  #黛玉妆造 #红楼梦仿妆林黛玉 #汉服妆造 #济南汉服",
+      "author": "西影扶苏化妆师苏苏",
+      "date": "2026-12-16",
+      "likes": 7891,
+      "url": "https://www.douyin.com/video/7719754837211461219",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "黛玉妆·红楼梦仿妆7872赞——与小红书「求黛玉妆造」需求呼应，双平台升温。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719741082934344571",
+      "title": "一个视频教会短发烫发控卷的底层逻辑，为什么你烫的总是感觉不对，这个视频点赞收藏起来反复观看#翘翘头 #朱斌剪烫#朱斌老师#无差别剪烫#女士四大风格剪烫 @朱斌老师小助理、杨树淋） @美发摄影师杨树淋创业版",
+      "author": "2046朱斌-风格剪烫",
+      "date": "2026-12-16",
+      "likes": 450,
+      "url": "https://www.douyin.com/video/7719741082934344571",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "短发烫发控卷底层逻辑——专业发型师理论型干货。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719372773520628553",
+      "title": "我脸红局促像个呆头鸟。#明制情侣 #cp感拉满 #汉服cp #明制汉服 #情侣",
+      "author": "ǒ耶不化妆",
+      "date": "2026-12-15",
+      "likes": 209837,
+      "url": "https://www.douyin.com/video/7719372773520628553",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "明制汉服情侣CP 20.9万赞，情侣旅拍流量密码。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719494342608991227",
+      "title": "我想我不够好  总让你眼泪掉~ #变妆 #氛围感 #反差#原创  #我想我不够好 @抖音小助手 @抖音作者助手 @DOU+小助手 @抖音创作灵感 @DOU+上热门 @会火",
+      "author": "墨柒七",
+      "date": "2026-12-15",
+      "likes": 69391,
+      "url": "https://www.douyin.com/video/7719494342608991227",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "「我想我不够好」BGM变妆6.9万赞，多创作者同题模仿矩阵。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719496830732732559",
+      "title": "15min超详细不剪辑化妆｜氛围感淡妆～ #新手化妆教程 #妆教 #妆容分享 #淡妆 #新手化妆",
+      "author": "是子仪呀",
+      "date": "2026-12-15",
+      "likes": 20043,
+      "url": "https://www.douyin.com/video/7719496830732732559",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "15min超详细不剪辑氛围感淡妆，真实长镜头信任感。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719400308501904889",
+      "title": "底妆卡粉都来学这个无粉感服帖底妆教程#新手化妆教程 #学化妆 #底妆教程 #美妆分享 #提高化妆技术",
+      "author": "你没活干吗",
+      "date": "2026-12-15",
+      "likes": 12536,
+      "url": "https://www.douyin.com/video/7719400308501904889",
+      "platform": "douyin",
+      "cats": [
+        "底妆",
+        "教程"
+      ],
+      "point": "卡粉痛点「无粉感服帖底妆」教程1.3万赞。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719549694343968505",
+      "title": "论明制汉服与雪景的适配度。#明制与雪景的适配度拉满 #冬日汉服妆造 #西安旅游攻略 #西安汉服妆造 #汉服小姐姐",
+      "author": "嘟嘟📷",
+      "date": "2026-12-15",
+      "likes": 8117,
+      "url": "https://www.douyin.com/video/7719549694343968505",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "明制×雪景西安旅拍8117赞，冬季限定场景营销。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719482796335606394",
+      "title": "田曦薇vivo发布会同款半扎高马尾🎀\n蓬松显发量，秒变高颅顶~\n #田曦薇同款 #田曦薇vivo#圣诞节日穿搭 #创作者中心 #创作灵感",
+      "author": "谢谢的编发日记",
+      "date": "2026-12-15",
+      "likes": 125,
+      "url": "https://www.douyin.com/video/7719482796335606394",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "田曦薇发布会同款半扎高马尾——明星同款+高颅顶显发量卖点。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719477270839357362",
+      "title": "大家要的韩子老师爆火妆容详细教程分享 漂亮女孩应该怎么化#新娘妆容分享#化妆干货教程#化妆保姆级教程#韩子老师#美妆教程",
+      "author": "黄山南沐摄影小雨",
+      "date": "2026-12-15",
+      "likes": 58,
+      "url": "https://www.douyin.com/video/7719477270839357362",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "爆火新娘妆容详细教程拆解，黄山地域+保姆级标签。",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719827030196293312",
+      "title": "穷极一生 只为找到一双为我流泪和偏爱的眼睛\n#紫萱#紫萱仿妆#仙剑奇侠传三 #洛阳汉服妆造 #古风妆造",
+      "author": "明月夜",
+      "date": "2026-12-16",
+      "likes": 12078,
+      "url": "https://www.douyin.com/video/7719827030196293312",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719820283598653541",
+      "title": "全网严肃进入大古风时代！#汉服造型 #古风妆造分享 #古风 #汉服 #妆造",
+      "author": "会化妆的乌冬面💅",
+      "date": "2026-12-16",
+      "likes": 4715,
+      "url": "https://www.douyin.com/video/7719820283598653541",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719858501547293922",
+      "title": "西安初雪好美 #明制与雪景的适配度拉满 #明制初雪 #雪景汉服氛围感 #汉服初雪 #初雪❄️",
+      "author": "小惠不会跳～（十二月底苏州南京拼",
+      "date": "2026-12-16",
+      "likes": 3848,
+      "url": "https://www.douyin.com/video/7719858501547293922",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721239239879717051",
+      "title": "苏州耗时两小时的美丽…冬天和明制真的好搭。在苏州做到了人生汉服妆造#明制汉服 #明制贵女 #苏州写真 #明制与雪景的适配度拉满 #苏州妆造",
+      "author": "碎碎绿豆沙",
+      "date": "2026-12-20",
+      "likes": 2695,
+      "url": "https://www.douyin.com/video/7721239239879717051",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721244225065550991",
+      "title": "只有这种妆造才值得我俩开两小时车来南京。#南京妆造 #留洋大小姐 #闺蜜 #南京妆造 #南京",
+      "author": "芝芝为荔枝",
+      "date": "2026-12-20",
+      "likes": 145,
+      "url": "https://www.douyin.com/video/7721244225065550991",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721006066075147707",
+      "title": "只有这种妆造才值得我开车两小时奔赴杭州…#汉服美学 #神仙 #杭州妆造 #汉服妆造 #汉服轻复原",
+      "author": "面包脑袋（妆造👀主页）",
+      "date": "2026-12-19",
+      "likes": 85,
+      "url": "https://www.douyin.com/video/7721006066075147707",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721235424445935059",
+      "title": "来开封怎么能不拍这个转场#明制汉服 #明制 #妆造",
+      "author": "X.",
+      "date": "2026-12-20",
+      "likes": 52,
+      "url": "https://www.douyin.com/video/7721235424445935059",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720639102777425393",
+      "title": "超绝氛围妆造来啦🕶️ #妆面展示 #妆面记录 #青岛化妆师 #青岛妆造 #氛围感",
+      "author": "妮可化妆小课堂",
+      "date": "2026-12-18",
+      "likes": 7,
+      "url": "https://www.douyin.com/video/7720639102777425393",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721703571923158242",
+      "title": "妆教来了！高颧骨阔面脸也能画的高智感妆容～高级又上镜都进来学#菱形脸 #新手化妆教程 #妆教 #潮妆研究所 #高智感妆容",
+      "author": "糖葫卢",
+      "date": "2026-12-21",
+      "likes": 10154,
+      "url": "https://www.douyin.com/video/7721703571923158242",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721700812837529467",
+      "title": "助力每一位新手小宝学会化妆！！第一弹（详细跟练版）图片博主：@傲娇 #化妆#新手化妆教程 #化妆思路#萌妹妆 #化妆教程",
+      "author": "呆微",
+      "date": "2026-12-21",
+      "likes": 371,
+      "url": "https://www.douyin.com/video/7721700812837529467",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721666844395127269",
+      "title": "三分钟学会这个服帖的底妆 原来卡粉脱妆不是粉底液的原因，无磨皮滤镜跟练版YC素材@化妆师琳琳 #如何打出服帖的底妆 #化妆干货 #底妆技巧 #秋冬底妆不卡粉 #美妆跟练",
+      "author": "阿晨晨晨",
+      "date": "2026-12-21",
+      "likes": 2856,
+      "url": "https://www.douyin.com/video/7721666844395127269",
+      "platform": "douyin",
+      "cats": [
+        "底妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721678874962087204",
+      "title": "这个3000w人看过的冷感小烟熏妆教来啦|9min超详细版 #妆教 #妆容教程 #烟熏妆 #冷感妆容 #冷都女",
+      "author": "江鱼礼礼",
+      "date": "2026-12-21",
+      "likes": 34544,
+      "url": "https://www.douyin.com/video/7721678874962087204",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721651747713770624",
+      "title": "普通女生苦练化妆打卡第三天啦✨ #新手化妆详细跟练教程 \n#化妆vlog美妆百万新星计划 \n#新手化妆教程 \n#普通女生化妆 \n#新手化妆技巧",
+      "author": "干锅土豆片",
+      "date": "2026-12-21",
+      "likes": 1054,
+      "url": "https://www.douyin.com/video/7721651747713770624",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719815353241209679",
+      "title": "当你不小心化对了高光！改善脸型变得很轻松#新手化妆 #化妆技巧 #妆教#美妆#变美",
+      "author": "奶蛋",
+      "date": "2026-12-16",
+      "likes": 299198,
+      "url": "https://www.douyin.com/video/7719815353241209679",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721190586871977829",
+      "title": "看似变装 实则妆教 #反差 #变妆   #二三里草本眼线笔 #妆教分享 #别错过",
+      "author": "我不是火蜥蜴",
+      "date": "2026-12-20",
+      "likes": 71866,
+      "url": "https://www.douyin.com/video/7721190586871977829",
+      "platform": "douyin",
+      "cats": [
+        "眼妆",
+        "变妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720978725224322923",
+      "title": "没有丑男人，只有懒男人，男生们一定要学会化妆。#男生化妆#男生发型 #假发 #伪素颜#男生化妆前后差异有多大",
+      "author": "阿东不冬",
+      "date": "2026-12-20",
+      "likes": 45813,
+      "url": "https://www.douyin.com/video/7720978725224322923",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720615416820960546",
+      "title": "张元英细眉烟熏妆跟练！新手简化版～ #难妆北练 #阿里北杯  #张元英  #潮妆研究所 #用这个新年金运妆迎好运",
+      "author": "阿里北杯",
+      "date": "2026-12-18",
+      "likes": 18365,
+      "url": "https://www.douyin.com/video/7720615416820960546",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720991485231778899",
+      "title": "适合阔面方圆脸的亚裔小猫妆容！ #方圆脸 #亚裔小猫妆容 #潮妆研究所 #美妆宝藏 （原创@荔枝没吃饱 ）",
+      "author": "彩虹糖不是糖（烧饼）",
+      "date": "2026-12-19",
+      "likes": 14574,
+      "url": "https://www.douyin.com/video/7720991485231778899",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721571490865500902",
+      "title": "眼影技法~平涂 #眼妆教程 #眼妆分享 #适合新手的眼妆教程 #新手眼妆教程 #新手化眼妆教程",
+      "author": "创影影视化妆学校～筱洁老师",
+      "date": "2026-12-21",
+      "likes": 7868,
+      "url": "https://www.douyin.com/video/7721571490865500902",
+      "platform": "douyin",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720494033260888954",
+      "title": "清冷系东方美学！老婆们妆容分享来啦 比较侧重于底妆和眼妆，一切都淡淡的但是很能突出美感，宝贝们年末快画起来呀！#斩女#东方美学 #转场变装 #妆容教程 #仅女生可见",
+      "author": "Paradiso（3w粉🎁）",
+      "date": "2026-12-18",
+      "likes": 5839,
+      "url": "https://www.douyin.com/video/7720494033260888954",
+      "platform": "douyin",
+      "cats": [
+        "眼妆",
+        "底妆",
+        "变妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719875610781446833",
+      "title": "妆教来啦！ #妆教 #水光感 #男生化妆",
+      "author": "拍拍",
+      "date": "2026-12-16",
+      "likes": 2002,
+      "url": "https://www.douyin.com/video/7719875610781446833",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720992756810941898",
+      "title": "4个简单的圣诞节妆容技巧🎅🎄 \n #圣诞妆容 #圣诞妆#美妆分享 #妆教 #圣诞快乐",
+      "author": "六一在撸妆",
+      "date": "2026-12-19",
+      "likes": 833,
+      "url": "https://www.douyin.com/video/7720992756810941898",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720957060216605986",
+      "title": "新手速成版！完美不卡粉妆容5min详细全妆跟练～步骤超全！超详细版#我的美妆日记 #新手化妆教程  #妆容分享 #妆前妆后 #美妆百万新星计划",
+      "author": "小舞美妆",
+      "date": "2026-12-20",
+      "likes": 150,
+      "url": "https://www.douyin.com/video/7720957060216605986",
+      "platform": "douyin",
+      "cats": [
+        "底妆",
+        "变妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720665646154411126",
+      "title": "分享男生裸妆化妆逻辑 谢谢大家的观看\n如果你们喜欢\n我努力继续分享\n#男生化妆 #男士妆面造型 #男生新手化妆 #新手男生化妆 #有效化妆教程",
+      "author": "是wing呀",
+      "date": "2026-12-18",
+      "likes": 96,
+      "url": "https://www.douyin.com/video/7720665646154411126",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720944654526500131",
+      "title": "7min超详细新手快速出门美式白开水妆 #新手化妆教程  #妆前  #新手化妆  #淡妆  #抖音时尚碎碎念",
+      "author": "茉莉教化妆",
+      "date": "2026-12-20",
+      "likes": 16,
+      "url": "https://www.douyin.com/video/7720944654526500131",
+      "platform": "douyin",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721712608718190181",
+      "title": "气晕了 太美啦 哈哈哈 #贵气千金感 #中式新娘造型",
+      "author": "几何妆造-艳子(美妆私教）",
+      "date": "2026-12-21",
+      "likes": 12,
+      "url": "https://www.douyin.com/video/7721712608718190181",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721668589330168297",
+      "title": "谁懂这种干净又甜美的白开水新娘妆🤍。真的很喜欢这种温柔又带点俏皮感的新娘妆！\n轻薄通透的奶油肌，搭配淡淡的蜜桃粉腮红，根根分明的睫毛，水润清透的玫瑰唇，连眼神里都藏着满满的幸福感。\n简约的低盘发搭配珍珠耳钉，披上蕾丝头纱的那一刻，温柔又浪漫。保留原生五官的灵气，精致得恰到好处，哪怕是怼脸特写也依旧耐看。\n大概这就是理想中嫁给爱情的模样吧～💍\n#如画妆造学院 #新娘妆造 #白开水新娘妆 #韩系新娘妆 #甜系新娘",
+      "author": "合肥如画星⭐冉老师",
+      "date": "2026-12-21",
+      "likes": 9,
+      "url": "https://www.douyin.com/video/7721668589330168297",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式",
+        "发型",
+        "眼妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720598879259266469",
+      "title": "山东小县城跟妆vlog来喽！ #婚礼现场记录 #山东婚礼跟妆 #枣庄新娘跟妆 #童画全球婚纱艺术馆#婚礼vlog记录",
+      "author": "童画化妆造型师-Jenny",
+      "date": "2026-12-18",
+      "likes": 335,
+      "url": "https://www.douyin.com/video/7720598879259266469",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720088341945694314",
+      "title": "新中式金调新娘妆丨自带金调贵气感直接拉满✨ #新中式新娘妆容造型 #新娘妆 #化妆教程 #新手学化妆 #美妆跟练",
+      "author": "美妆变妆营",
+      "date": "2026-12-17",
+      "likes": 268,
+      "url": "https://www.douyin.com/video/7720088341945694314",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719876515706521728",
+      "title": "02年研究生兼职模特 去山东泰安拍婚纱 日入四位数的vlog来啦（今天录了你们喜欢的小众新中式妆容可以学一下）#模特木木 #婚纱模特 #学化妆 #vlog十亿流量扶持计划 #小众新娘妆",
+      "author": "木木model（12月江苏）",
+      "date": "2026-12-16",
+      "likes": 160,
+      "url": "https://www.douyin.com/video/7719876515706521728",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719508636283897832",
+      "title": "可爱新娘的跟妆vlog.#新娘跟妆 #新娘跟妆vlog #新娘跟妆造型 #成都新娘跟妆 #新娘跟妆",
+      "author": "冉造型靓靓",
+      "date": "2026-12-15",
+      "likes": 50,
+      "url": "https://www.douyin.com/video/7719508636283897832",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721240476830306442",
+      "title": "丝滑转场 #中式新娘妆容造型 #转场 #聊城曼薇婚纱 #聊城化妆师咗咗 #妆前妆后",
+      "author": "曼薇婚纱化妆师咗咗",
+      "date": "2026-12-20",
+      "likes": 19,
+      "url": "https://www.douyin.com/video/7721240476830306442",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式",
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720599393997748901",
+      "title": "果然每个女孩都是结婚时候最好看🥰 #交出你的秀禾妆造 #中式婚礼妆造",
+      "author": "多多Money不多",
+      "date": "2026-12-18",
+      "likes": 18,
+      "url": "https://www.douyin.com/video/7720599393997748901",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720809447459401914",
+      "title": "气质秀禾新娘妆面分享✨。给大家拆解气质秀禾新娘妆的完整步骤，简单好学上手快。 \n#化妆前后对比 #新娘妆 #零基础学化妆 #化妆师干货分享 #新娘必看",
+      "author": "makeup-轩",
+      "date": "2026-12-19",
+      "likes": 17,
+      "url": "https://www.douyin.com/video/7720809447459401914",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719739053729929637",
+      "title": "淡颜新娘适配的清透中式妆，避开浓艳厚重，放大原生柔和感，端庄耐看温柔刚刚好 #中式新娘造型 #中式新娘妆容造型",
+      "author": "筱婷是个化妆师",
+      "date": "2026-12-16",
+      "likes": 9,
+      "url": "https://www.douyin.com/video/7719739053729929637",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721064494067253107",
+      "title": "结婚化这个妆可以吗？#展示一款贵气感新娘妆面 #新娘主纱妆容造型 #高级感新娘  #贵气千金妆 #合肥婚礼跟妆",
+      "author": "A施（图文版）",
+      "date": "2026-12-20",
+      "likes": 3,
+      "url": "https://www.douyin.com/video/7721064494067253107",
+      "platform": "douyin",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721713905823169713",
+      "title": "为了你我犯下醉~还是好喜欢明制贵女#明制贵女 #明制汉服 #汉服妆造",
+      "author": "文文汉服妆造",
+      "date": "2026-12-21",
+      "likes": 2955,
+      "url": "https://www.douyin.com/video/7721713905823169713",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720097153099739483",
+      "title": "为什么剧组都用半披头套？ #汉服发型教程分享 #古风妆造 #剧组化妆师 #汉服妆造记录 #古装造型",
+      "author": "冰冰的剧组日常",
+      "date": "2026-12-17",
+      "likes": 411,
+      "url": "https://www.douyin.com/video/7720097153099739483",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服",
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721337386747937275",
+      "title": "在杭州耗时两小时的美丽汉服出片啦！#杭州西湖妆造 #冬日汉服氛围感 #汉服 #明制汉服 #汉服妆造",
+      "author": "春山梦",
+      "date": "2026-12-20",
+      "likes": 109,
+      "url": "https://www.douyin.com/video/7721337386747937275",
+      "platform": "douyin",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721707140071882405",
+      "title": "向左还是向右#变装 #手势舞 #转场 #向左向右 yc@阿小朵",
+      "author": "糕冷瑶瑶瑶🍔",
+      "date": "2026-12-21",
+      "likes": 121133,
+      "url": "https://www.douyin.com/video/7721707140071882405",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721690914712731362",
+      "title": "38岁凭本事变后天小美女…#变装 #妆前妆后 #有效化妆vs无效化妆 #反差",
+      "author": "莓小莓",
+      "date": "2026-12-21",
+      "likes": 336,
+      "url": "https://www.douyin.com/video/7721690914712731362",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721648458301459721",
+      "title": "是珍珠落在脸上，手搓珍珠圣女妆虽迟但到~#清冷破碎感#珍珠圣女妆#变装#仿妆",
+      "author": "于二白_",
+      "date": "2026-12-21",
+      "likes": 17181,
+      "url": "https://www.douyin.com/video/7721648458301459721",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719484100365732800",
+      "title": "wu～变个装～ #小池瑶变装反差感拉满 #undressrehearsal #小池摇 #抖音玩法合伙人计划 #抖舞玩法模范生",
+      "author": "小狸牙💦",
+      "date": "2026-12-15",
+      "likes": 436144,
+      "url": "https://www.douyin.com/video/7719484100365732800",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721312735276244203",
+      "title": "真是个坏孩子 #comeback变装 #变装",
+      "author": "KarMa",
+      "date": "2026-12-20",
+      "likes": 75612,
+      "url": "https://www.douyin.com/video/7721312735276244203",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719799892731043994",
+      "title": "你的不经意  我掉进陷阱#歌曲你的不经意 #变妆#氛围感#转场",
+      "author": "糖周",
+      "date": "2026-12-16",
+      "likes": 55704,
+      "url": "https://www.douyin.com/video/7719799892731043994",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721359883161364154",
+      "title": "梦境的意义 爱是痛的替代品 #变装 #转场",
+      "author": "七莫",
+      "date": "2026-12-20",
+      "likes": 37396,
+      "url": "https://www.douyin.com/video/7721359883161364154",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720960520505807026",
+      "title": "变装回归 #Jenniferrrr_ #变装 #黑皮 #反差 #tiktok",
+      "author": "Jenniferrrr_",
+      "date": "2026-12-19",
+      "likes": 35679,
+      "url": "https://www.douyin.com/video/7720960520505807026",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720936365122448552",
+      "title": "跟你们这些换头的拼了#普通人变妆挑战",
+      "author": "逆风_",
+      "date": "2026-12-19",
+      "likes": 34248,
+      "url": "https://www.douyin.com/video/7720936365122448552",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720919475017069987",
+      "title": "我一直在笑啊啊啊啊#变装 #变妆 #男生化妆 #化妆前后反差挑战 #反差 yc：@桂哥M🖤",
+      "author": "川奈樱姬",
+      "date": "2026-12-19",
+      "likes": 33845,
+      "url": "https://www.douyin.com/video/7720919475017069987",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719902391843368827",
+      "title": "你等我换个头～ #擦粉舞 #变装 #妆前妆后 #反差 #手势舞",
+      "author": "羊羊",
+      "date": "2026-12-16",
+      "likes": 26338,
+      "url": "https://www.douyin.com/video/7719902391843368827",
+      "platform": "douyin",
+      "cats": [
+        "变妆"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721707570335527154",
+      "title": "#日常盘发造型教学 #日常盘发教程分享 #谁扎谁好看的氛围感发型 #日常发型分享 #简单易上手发型",
+      "author": "优雅盘发课堂",
+      "date": "2026-12-21",
+      "likes": 149,
+      "url": "https://www.douyin.com/video/7721707570335527154",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720225776653748066",
+      "title": "#发型分享#盘发#日常发型#发型教程#手残党姐妹也能学会的发型",
+      "author": "水系すい发型分享",
+      "date": "2026-12-17",
+      "likes": 44698,
+      "url": "https://www.douyin.com/video/7720225776653748066",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7719721175965947378",
+      "title": "一分钟教会你五款发型#编发教程 #扎发教程 #盘发教程 #秋冬适合什么发型 #日常编发教程",
+      "author": "小囿是我~",
+      "date": "2026-12-16",
+      "likes": 9304,
+      "url": "https://www.douyin.com/video/7719721175965947378",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721020031806688682",
+      "title": "#日常发型分享 #女生必学发型",
+      "author": "oa",
+      "date": "2026-12-19",
+      "likes": 6720,
+      "url": "https://www.douyin.com/video/7721020031806688682",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720848268208538801",
+      "title": "慵懒感发型教程#丸子头 #低盘发 #手残党友好发型 #美女感 #慵懒感",
+      "author": "小鱼不吃鱼",
+      "date": "2026-12-19",
+      "likes": 6687,
+      "url": "https://www.douyin.com/video/7720848268208538801",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721544469380167049",
+      "title": "看一遍就能学会的简约时尚低盘发。\n#气质盘发 #教学发型#简单易学 #日常发型分享 #日常盘发造型教学",
+      "author": "森森造型设计",
+      "date": "2026-12-21",
+      "likes": 2376,
+      "url": "https://www.douyin.com/video/7721544469380167049",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720552007853799801",
+      "title": "三七侧背超详细教程，每一步都有详细讲解。 #三七侧背 #手残党男生发型教程 #男生发型打理教程 #男生发型教学 #三七分发型",
+      "author": "专属你的电子托尼",
+      "date": "2026-12-18",
+      "likes": 1079,
+      "url": "https://www.douyin.com/video/7720552007853799801",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7721289309740284154",
+      "title": "#编发教程 #盘发教程 #丸子头 #简单发型 #手残党也能学会的发型",
+      "author": "sylvia7轻奢韩饰",
+      "date": "2026-12-20",
+      "likes": 483,
+      "url": "https://www.douyin.com/video/7721289309740284154",
+      "platform": "douyin",
+      "cats": [
+        "发型",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "7720959722510010275",
+      "title": "#一个发饰就能搞定的简单发型 #喜欢这款扎法的姐妹学起来 #氛围感拉满的发型",
+      "author": "小妹编发",
+      "date": "2026-12-19",
+      "likes": 13,
+      "url": "https://www.douyin.com/video/7720959722510010275",
+      "platform": "douyin",
+      "cats": [
+        "发型"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2a010c00000000140215db",
+      "title": "在扬州东关街做的明制妆造，真的好美啊！！",
+      "author": "扬州旗袍汉服化妆师茉莉",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b2a010c00000000140215db?xsec_token=ABlIJQS8pOCovbtzvhYQ1COcVro0kkaH68A5GgVqSwdVw=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b2a006e0000000006026ca7",
+      "title": "谁敢信这是在苏州花 168r 做的明制妆造🉑",
+      "author": "小怪兽丨汉服旅拍体验馆",
+      "date": "2026-12-22",
+      "likes": 2,
+      "url": "https://www.xiaohongshu.com/explore/6b2a006e0000000006026ca7?xsec_token=ABlIJQS8pOCovbtzvhYQ1COQ2BeDg1O41shqedScHR5tA=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fdbc000000000d03189d",
+      "title": "南京真的没人喜欢这种干净清透的明制妆造吗",
+      "author": "化妆像美颜的化妆师米颜",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29fdbc000000000d03189d?xsec_token=ABaqPym9VpCv9biPzYAYeDZGBOeajeYpUEATnGTi7JbrA=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fd4c00000000280230b8",
+      "title": "感觉这个妆造有点高级～",
+      "author": "F.T I 美妆工作室",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29fd4c00000000280230b8?xsec_token=ABaqPym9VpCv9biPzYAYeDZN8UdxgrNRmP_LyVhybpl6U=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fd47000000000c00c6aa",
+      "title": "新中式妆造互勉招募｜新手化妆师练习用",
+      "author": "卷卷",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29fd47000000000c00c6aa?xsec_token=ABaqPym9VpCv9biPzYAYeDZC_UUrXsqFaTNSYd38WxKoI=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fcfe000000000f032d2a",
+      "title": "羽毛轻舞·创意羽毛妆造",
+      "author": "玥东方",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29fcfe000000000f032d2a?xsec_token=ABaqPym9VpCv9biPzYAYeDZHFqGXyPWrvl6Y5hE1O4gUA=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fab3000000000d0383a6",
+      "title": "💙太美啦✨！张杰北京跨年站妆造约妆～",
+      "author": "化妆师--安安🌸",
+      "date": "2026-12-22",
+      "likes": 2,
+      "url": "https://www.xiaohongshu.com/explore/6b29fab3000000000d0383a6?xsec_token=ABaqPym9VpCv9biPzYAYeDZAaB9NxVsshmlKILLoPwtUc=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fa9d000000000902c0a1",
+      "title": "来扬州谁能拒绝这套毛绒旗袍妆造！",
+      "author": "扬州汉服化妆师乌梅子",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29fa9d000000000902c0a1?xsec_token=ABaqPym9VpCv9biPzYAYeDZAprUGR5LaABXozb8k9D3b0=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f77c000000000901bbfd",
+      "title": "杭州西湖旗袍➕妆造➕披肩199r全包‼️",
+      "author": "观荷化妆师小颜(杭州版）",
+      "date": "2026-12-22",
+      "likes": 5,
+      "url": "https://www.xiaohongshu.com/explore/6b29f77c000000000901bbfd?xsec_token=ABaqPym9VpCv9biPzYAYeDZOVy4Qg8GFt5cPbXdI4KS9E=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f494000000000602458d",
+      "title": "上海冬季明制➕妆造299r拿下🍃一价全包",
+      "author": "化妆师爆爆",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29f494000000000602458d?xsec_token=ABaqPym9VpCv9biPzYAYeDZLBfk1b47_4MvjYkXoTvlio=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f3c7000000000902e8dd",
+      "title": "圣诞节妆造真的爱了",
+      "author": "笑笑是个化妆师🦋",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29f3c7000000000902e8dd?xsec_token=ABaqPym9VpCv9biPzYAYeDZMtO1vCRxn8-7nxFwWBYzXc=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f122000000002a004afb",
+      "title": "在南京 老门东耗时 1.5h 的黛玉妆造！绝",
+      "author": "i虞小姬（南京知我汉服写真小店长）",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29f122000000002a004afb?xsec_token=ABaqPym9VpCv9biPzYAYeDZJaLesSU0X-3e5Ag2SniiVY=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29ef2a000000000901e68f",
+      "title": "开封秋冬季明制➕妆造180r拿下🍃一价全包",
+      "author": "花间月汉服旅拍馆",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29ef2a000000000901e68f?xsec_token=ABaqPym9VpCv9biPzYAYeDZBc6V49Ps8toMkBi2ctrC6o=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "古风汉服"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29ed11000000000202eb86",
+      "title": "婚礼圆满结束，夸夸我的妆造老师！！",
+      "author": "没空当美女",
+      "date": "2026-12-22",
+      "likes": 2,
+      "url": "https://www.xiaohongshu.com/explore/6b29ed11000000000202eb86?xsec_token=ABaqPym9VpCv9biPzYAYeDZNK5aP3fLJ58jDuBOe58iwE=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29eb2f000000001203d39e",
+      "title": "沈阳耗时1小时的温柔格格妆造…回头率超高",
+      "author": "予初写真馆（沈阳店）",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29eb2f000000001203d39e?xsec_token=ABaqPym9VpCv9biPzYAYeDZCgfto711Tk_St-OAVCbuwE=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f54e0000000013006639",
+      "title": "新手化妆入门｜从零开始学化妆",
+      "author": "Pieces 小鱼",
+      "date": "2026-12-22",
+      "likes": 4,
+      "url": "https://www.xiaohongshu.com/explore/6b29f54e0000000013006639?xsec_token=ABaqPym9VpCv9biPzYAYeDZBKm16gpLcnJLa5rzs5g89M=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f2c1000000001300bb8f",
+      "title": "不会化妆，先练这6个基本功",
+      "author": "化妆师安琪- Angel",
+      "date": "2026-12-22",
+      "likes": 9,
+      "url": "https://www.xiaohongshu.com/explore/6b29f2c1000000001300bb8f?xsec_token=ABaqPym9VpCv9biPzYAYeDZKAlhT5QWgBXvT6MOWDe-vs=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29e893000000000d00658a",
+      "title": "粉嫩眼妆教程来啦！",
+      "author": "鱼干都给你",
+      "date": "2026-12-22",
+      "likes": 7,
+      "url": "https://www.xiaohongshu.com/explore/6b29e893000000000d00658a?xsec_token=ABaqPym9VpCv9biPzYAYeDZFPP8hWbHFd4yh3BDTNLaIY=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "眼妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29ddda00000000090160f8",
+      "title": "塌鼻梁秒变立体小翘鼻修容教程！",
+      "author": "韩免柜姐Sofia",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29ddda00000000090160f8?xsec_token=ABaqPym9VpCv9biPzYAYeDZJTYg4AiIwhw0O93yUyvQVk=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "底妆",
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b263eb0000000000401ad5a",
+      "title": "明日香妆容教程纯享版",
+      "author": "烛浓",
+      "date": "2026-12-19",
+      "likes": 238,
+      "url": "https://www.xiaohongshu.com/explore/6b263eb0000000000401ad5a?xsec_token=ABm9dInc-QitpfEmeDqrGwYsO9zaBmYeLSLESWojwkleE=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b293aee000000001003f316",
+      "title": "新手化妆教程",
+      "author": "小冰雪",
+      "date": "2026-12-21",
+      "likes": 172,
+      "url": "https://www.xiaohongshu.com/explore/6b293aee000000001003f316?xsec_token=ABaqPym9VpCv9biPzYAYeDZAr-VVkk1X-i8rS2PXKmYZU=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b28f23d00000000280129ad",
+      "title": "妆教|俏皮甜美妆～放大细节的超详细化妆步骤",
+      "author": "花卷卷",
+      "date": "2026-12-21",
+      "likes": 175,
+      "url": "https://www.xiaohongshu.com/explore/6b28f23d00000000280129ad?xsec_token=ABBxcb1vn9dpAZH-X8e6nMiHh7BajpC-XgIwgBAotsTXM=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fba2000000002903fcb9",
+      "title": "新娘妆｜极简温柔！太爱了",
+      "author": "深圳化妆师-CC",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29fba2000000002903fcb9?xsec_token=ABaqPym9VpCv9biPzYAYeDZL0wmGhOgfarx9bgwBYfH3Y=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29fb19000000001300458d",
+      "title": "一整个被这个新娘妆美到了！",
+      "author": "阿牛阿",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29fb19000000001300458d?xsec_token=ABaqPym9VpCv9biPzYAYeDZA5q8lAGX5lIUuBhWicOas0=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f66d000000000401e359",
+      "title": "又有好事发生啦！饶平的新娘宝子们👀过来",
+      "author": "饶平化妆师雪儿",
+      "date": "2026-12-22",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b29f66d000000000401e359?xsec_token=ABaqPym9VpCv9biPzYAYeDZPcaIpopi-fBGV-hw5jTK3A=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29f4c1000000000c00d96d",
+      "title": "小众风格新娘妆造➕好评",
+      "author": "晓境美学工作室",
+      "date": "2026-12-22",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b29f4c1000000000c00d96d?xsec_token=ABaqPym9VpCv9biPzYAYeDZHhrXP2Uify6_hZYn5uyn-w=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29e8ea000000002501da3e",
+      "title": "泰系混血感新娘｜一整个美到心巴上✨",
+      "author": "MorningHo✨",
+      "date": "2026-12-22",
+      "likes": 5,
+      "url": "https://www.xiaohongshu.com/explore/6b29e8ea000000002501da3e?xsec_token=ABaqPym9VpCv9biPzYAYeDZLjQH2m6Jqhr9uFQR-4vzWw=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29e3240000000004024a0d",
+      "title": "聊城跟妆｜韩系清透新娘妆 水光氧气感✨",
+      "author": "聊城曼薇婚纱博物馆",
+      "date": "2026-12-22",
+      "likes": 2,
+      "url": "https://www.xiaohongshu.com/explore/6b29e3240000000004024a0d?xsec_token=ABaqPym9VpCv9biPzYAYeDZLjqiaUYY-V733KpMRX2Uys=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b291eca000000002a00ed61",
+      "title": "大足新娘妆｜中式造型真的太美啦～",
+      "author": "大足池野CHIYE化妆",
+      "date": "2026-12-21",
+      "likes": 1,
+      "url": "https://www.xiaohongshu.com/explore/6b291eca000000002a00ed61?xsec_token=ABaqPym9VpCv9biPzYAYeDZIlOSIjOgragx31LfR_bNbw=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b290fe5000000002a00f77b",
+      "title": "潮汕新娘妆/汕头上门化妆师",
+      "author": "汕头化妆师小君（私信不回）",
+      "date": "2026-12-21",
+      "likes": 0,
+      "url": "https://www.xiaohongshu.com/explore/6b290fe5000000002a00f77b?xsec_token=ABaqPym9VpCv9biPzYAYeDZECBiubJzDxY_e1Mw-wPSIs=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "新娘·新中式"
+      ],
+      "point": "",
+      "confidence": "verified"
+    },
+    {
+      "id": "6b29094a00000000090194f2",
+      "title": "黑白晚宴双人妆造🦋",
+      "author": "乌鲁木齐Lya莉娅美妆",
+      "date": "2026-12-21",
+      "likes": 2,
+      "url": "https://www.xiaohongshu.com/explore/6b29094a00000000090194f2?xsec_token=ABaqPym9VpCv9biPzYAYeDZH1ltvyyN5AhuZP2-jWtnXk=&xsec_source=pc_search",
+      "platform": "xhs",
+      "cats": [
+        "教程"
+      ],
+      "point": "",
+      "confidence": "verified"
+    }
+  ]
+}

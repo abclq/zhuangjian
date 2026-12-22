@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>妆笺 · 私人妆造灵感库</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script defer src="curation.js?v=3"></script>
+  <script defer src="app.js?v=3"></script>
+</head>
+<body>
+  <header><div class="wrap mast">
+    <button class="wordmark" data-action="home" aria-label="妆笺首页"><img src="mark.svg" alt="" width="36" height="36">妆笺</button>
+    <nav aria-label="灵感库"><button data-tab="all"><i data-i="grid"></i>发现</button><button data-tab="daily"><i data-i="sun"></i>今日精选</button><button data-tab="saved"><i data-i="bookmark"></i>收藏夹</button></nav>
+    <label class="search"><i data-i="search"></i><input id="q" type="search" autocomplete="off" aria-label="搜索灵感" placeholder="搜妆容、风格、作者…"></label>
+    <button class="icon info" data-action="about" aria-label="素材更新与本机存储"><i data-i="info"></i></button>
+  </div></header>
+  <main class="wrap">
+    <div class="titlebar"><div><h1 id="title">灵感画廊</h1><span id="count" aria-live="polite"></span></div>
+      <div class="tools"><label id="sortLabel"><i data-i="sort"></i><select aria-label="排序" id="sort"><option value="smart">推荐</option><option value="date">最新发布</option><option value="likes">最多点赞</option></select></label><button id="filter" data-action="filter"><i data-i="filter"></i><span>精筛</span></button></div>
+    </div>
+    <div id="boards" class="rail" hidden></div>
+    <div class="rail" id="quick" aria-label="常用主题"></div><div id="tokens"></div>
+    <div id="notice" role="status">正在整理灵感…</div>
+    <section id="feed" aria-label="灵感素材"></section>
+    <button id="more" data-action="more" hidden>加载更多</button>
+    <div id="end"></div>
+  </main>
+  <dialog id="detail" aria-label="作品详情"></dialog>
+  <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+  <dialog id="viewer" aria-label="查看大图"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
