@@ -44,6 +44,9 @@ def classify(title):
     return cats or ["教程"]  # 泛妆造内容粗归教程
 
 
+MIN_LIKES = 3000  # 兴趣高赞门槛：点赞 <3000 不收录
+
+
 def keep(title):
     return bool(INCLUDE.search(title)) and not EXCLUDE.search(title)
 
@@ -123,6 +126,8 @@ def main():
         for it in dy_raw.get("items", []):
             if not it.get("id") or not keep(it.get("title", "")):
                 continue
+            if it.get("likes") is not None and it["likes"] < MIN_LIKES:
+                continue
             items.append({
                 "id": str(it["id"]), "title": it["title"], "author": it.get("author"),
                 "date": it.get("date"), "likes": it.get("likes"), "url": it["url"],
@@ -131,7 +136,9 @@ def main():
             })
     # 小红书：latest 优先 + top 补充，最多 40 条补详情
     if xhs_raw and xhs_raw.get("ok"):
-        cand = [it for it in xhs_raw.get("items", []) if it.get("id") and keep(it.get("title", ""))]
+        cand = [it for it in xhs_raw.get("items", [])
+                if it.get("id") and keep(it.get("title", ""))
+                and (it.get("likes") is None or it["likes"] >= MIN_LIKES)]
         cand.sort(key=lambda x: 0 if x.get("sort_source") == "latest" else 1)
         picked, seen = [], set()
         for it in cand:
@@ -164,17 +171,20 @@ def main():
         sys.exit(r.returncode)
     if DEPLOY.is_dir():
         site = BASE.parent / "site"
-        for f in ("mark.svg", "style.css", "curation.js", "app.js", "data.json", "index.html"):
-            if not (site / f).is_file():
+        build = BASE.parent / "studio" / "build.py"
+        if build.is_file():
+            subprocess.run([sys.executable, str(build), "--data", str(DATA), "--out", str(site / "studio.html")], check=True)
+        pairs = [("data.json", "data.json")]
+        if (site / "studio.html").is_file():
+            pairs.append(("studio.html", "index.html"))
+        for src_name, dst_name in pairs:
+            if not (site / src_name).is_file():
                 continue
-            pending = DEPLOY / ("." + f + ".pending")
-            shutil.copyfile(site / f, pending)
+            pending = DEPLOY / ("." + dst_name + ".pending")
+            shutil.copyfile(site / src_name, pending)
             pending.chmod(0o644)
-            pending.replace(DEPLOY / f)
+            pending.replace(DEPLOY / dst_name)
         print(f"synced to {DEPLOY}")
-        media = BASE.parent / "inspiration" / "media.py"
-        if media.is_file() and (site / "curation.js").is_file():
-            subprocess.run(["/usr/bin/python3", str(media), "collected"], check=True)
 
 
 if __name__ == "__main__":

@@ -35,8 +35,12 @@ def main():
         index[(it.get("platform") or "douyin", str(it["id"]))] = it
 
     added, refreshed = 0, 0
+    min_likes = int(os.environ.get("MIN_LIKES", "3000"))
     for it in payload.get("items", []):
         key = (it.get("platform") or "douyin", str(it["id"]))
+        if it.get("likes") is not None and it["likes"] < min_likes:
+            print(f"SKIP 点赞<{min_likes}: {it.get('title', key)}", file=sys.stderr)
+            continue
         if not it.get("cats") or not set(it["cats"]) <= CATS:
             print(f"SKIP 非法分类: {it.get('title', key)}", file=sys.stderr)
             continue
