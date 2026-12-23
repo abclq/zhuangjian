@@ -7,3 +7,6 @@ venv-*/
 *.log
 media.lock
 previews/
+
+# 本机修改前备份，不进入版本库
+*.bak-*
