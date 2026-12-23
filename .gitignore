@@ -10,3 +10,6 @@ previews/
 
 # 本机修改前备份，不进入版本库
 *.bak-*
+
+# 误嵌套副本不纳入源码版本
+studio/studio/
