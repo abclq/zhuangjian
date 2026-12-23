@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妆笺 · 化妆师灵感工作台</title>
+<style>/*STYLE*/</style></head>
+<body>
+<!--ICONS-->
+<header><div class="shell top">
+<button class="wordmark" data-page="home" aria-label="妆笺首页"><svg width="40" height="40" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path id="petal" d="M20 19C20 13 10 8 20 0C30 8 20 13 20 19Z"/><use href="#petal" transform="rotate(72 20 20)"/><use href="#petal" transform="rotate(144 20 20)"/><use href="#petal" transform="rotate(216 20 20)"/><use href="#petal" transform="rotate(288 20 20)"/></svg>妆笺</button>
+<nav aria-label="主菜单"><button data-page="home">工作台</button><button data-page="works">妆造库</button><button data-page="music">BGM 雷达</button><button data-page="saved">收藏夹</button><button data-page="accounts">账号管理<span id="due" hidden></span></button></nav>
+<div class="tools"><button class="square" data-act="theme" aria-label="切换明暗模式"></button><button class="btn primary" data-act="plan"><svg class="ico"><use href="#i-clapperboard"/></svg>拍摄清单<span id="count"></span></button></div>
+</div></header>
+<main class="shell"><div class="heading"><div><h1></h1><div id="meta"></div></div><label class="search"><svg class="ico"><use href="#i-search"/></svg><input type="search" autocomplete="off" placeholder="搜妆容、作者、BGM…" aria-label="搜索作品或音乐"></label></div>
+<section id="sync-panel" class="panel" aria-label="作品库同步" hidden></section>
+<section id="feature" aria-label="编辑精选与音乐"></section>
+<section id="content"></section>
+<footer><span>妆笺　 /　化妆师灵感工作台</span><button data-act="about">数据与使用说明</button></footer></main>
+<dialog aria-labelledby="dialogTitle"></dialog><div role="status" id="toast"></div>
+<script id="catalog" type="application/json">/*DATA*/</script>
+<script>/*APP*/</script></body></html>

@@ -3,6 +3,8 @@
 # crontab 示例（每天 09:00，北京时间）：
 #   0 9 * * * cd ~/makeup-kit/crawlers && bash auto_daily.sh >> ~/makeup-kit/crawlers/out/daily.log 2>&1
 set -uo pipefail
+# cron / systemd 的默认 PATH 只有 /usr/bin，node 是 v18，Spider_XHS 的 x-rap-param 签名要 node>=20
+export PATH="/home/wang/.hermes/node/bin:$PATH"
 cd "$(dirname "$0")"
 TODAY=$(TZ=Asia/Shanghai date +%Y%m%d)
 mkdir -p out
